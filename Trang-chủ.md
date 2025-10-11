@@ -2,9 +2,9 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Cộng đồng: https://www.facebook.com/groups/iotthinks
 
 ### 1. Test nhanh
-* Vị trí các node và repeater quan trọng: [here](url)
-* Test node: [here](url)
-* Test repeater: [here](url)
+* Vị trí các node và repeater quan trọng
+* Test node
+* Test repeater
 
 ### 2. Thông tin cơ bản
 * Tần số sử dụng
