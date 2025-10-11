@@ -5,9 +5,9 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * [Test companion node](url)
 * [Test repeater](url)
 
-2. Kiến trúc hệ thống LoRa Mesh
-3. Các thiết bị được hỗ trợ
-4. Thông tin cấu hình cần thiết
+1. Kiến trúc hệ thống LoRa Mesh
+1. Các thiết bị được hỗ trợ
+1. Thông tin cấu hình cần thiết
 
 
 
