@@ -15,9 +15,14 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Gửi tin cho nhóm riêng
 
 ### 3. Thông tin chuyên sâu
+* Đánh dấu vị trí repeater lên bản đồ Internet
 * Flash firmware cho node
 * Flash firmware cho repeater
 * Nâng cấp firmware cho repeater qua WiFi
+
+### 4. Thông tin tích hợp cảm biến
+Sẽ thực hiện trong giai đoạn 2.
+Dự kiến vào đầu năm 2026.
 
 
 
