@@ -1,4 +1,5 @@
 Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
+* Facebook group: https://www.facebook.com/groups/iotthinks
 
 ### 1. Thông tin nhanh để test LoRa Mesh
 * Vị trí các node và repeater quan trọng: [here](url)
