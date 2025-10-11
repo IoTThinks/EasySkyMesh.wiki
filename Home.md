@@ -1,5 +1,8 @@
 Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Hỗ trợ cộng đồng: https://www.facebook.com/groups/iotthinks
+* Giai đoạn 1: Kết nối LoRa Mesh tại các thành phố và tỉnh thành ở Việt Nam. Bắt đầu tháng 10/2025.
+* Giai đoạn 2: Triển khai ứng dụng cảm biến diện rộng.
+* Giai đoạn 3: Triển khai ứng dụng thông minh diện rộng.
 
 ### 1. Test nhanh
 * Thông tin các node và repeater quan trọng
@@ -19,12 +22,6 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Flash firmware cho node
 * Flash firmware cho repeater
 * Nâng cấp firmware cho repeater qua WiFi
-
-### [Giai đoạn 2] Ứng dụng cảm biến diện rộng
-Sẽ thực hiện trong giai đoạn 2. Dự kiến vào đầu năm 2026.
-
-### [Giai đoạn 3] Ứng dụng thông minh diện rộng
-Sẽ thực hiện trong giai đoạn 3. Dự kiến vào giữa năm 2026.
 
 
 
