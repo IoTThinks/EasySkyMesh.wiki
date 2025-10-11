@@ -1,8 +1,9 @@
 Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 
 ### 1. Thông tin nhanh để test LoRa Mesh
-* [Test companion node](url)
-* [Test repeater](url)
+* Vị trí các node và repeater quan trọng: [here](url)
+* Test node: [here](url)
+* Test repeater: [here](url)
 
 ### 2. Kiến trúc hệ thống LoRa Mesh
 
