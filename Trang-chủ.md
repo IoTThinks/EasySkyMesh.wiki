@@ -7,6 +7,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Test repeater
 
 ### 2. Thông tin cơ bản
+* Kiến trúc LoRa Mesh
 * Tần số sử dụng
 * Các thiết bị được hỗ trợ
 * Gửi tin cho tất cả mọi người (Public)
