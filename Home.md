@@ -21,10 +21,10 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Nâng cấp firmware cho repeater qua WiFi
 
 ### [Giai đoạn 2] Ứng dụng cảm biến diện rộng
-Sẽ thực hiện trong giai đoạn 2.
+Sẽ thực hiện trong giai đoạn 2. Dự kiến vào đầu năm 2026.
 
 ### [Giai đoạn 3] Ứng dụng thông minh diện rộng
-Sẽ thực hiện trong giai đoạn 3.
+Sẽ thực hiện trong giai đoạn 3. Dự kiến vào giữa năm 2026.
 
 
 
