@@ -20,10 +20,10 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Flash firmware cho repeater
 * Nâng cấp firmware cho repeater qua WiFi
 
-### [Giai đoạn 2] Triển khai ứng dụng cảm biến diện rộng.
+### [Giai đoạn 2] Ứng dụng cảm biến diện rộng
 Sẽ thực hiện trong giai đoạn 2.
 
-### [Giai đoạn 3] Triển khai ứng dụng thông minh diện rộng.
+### [Giai đoạn 3] Ứng dụng thông minh diện rộng
 Sẽ thực hiện trong giai đoạn 3.
 
 
