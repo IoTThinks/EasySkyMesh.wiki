@@ -1,5 +1,13 @@
-Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam
+Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 
 ## 1. Thông tin nhanh để test LoRa Mesh
 
-## 2. Thông tin cấu hình cần thiết
+## 2. Kiến trúc hệ thống
+
+## 3. Các thiết bị được hỗ trợ
+
+## 4. Thông tin cấu hình cần thiết
+
+
+
+
