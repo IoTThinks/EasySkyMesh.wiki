@@ -22,7 +22,6 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 
 ### 4. Thông tin tích hợp cảm biến
 Sẽ thực hiện trong giai đoạn 2.
-Dự kiến vào đầu năm 2026.
 
 
 
