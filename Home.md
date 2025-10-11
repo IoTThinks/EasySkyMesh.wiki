@@ -1,6 +1,5 @@
 Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 
-**Mục lục**
 ### 1. Thông tin nhanh để test LoRa Mesh
 * [Test companion node](url)
 * [Test repeater](url)
