@@ -19,7 +19,6 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 ### 3. Thông tin chuyên sâu
 * Flash firmware cho node
 * Flash firmware cho repeater
-* Nâng cấp firmware cho repeater qua WiFi
 
 
 
