@@ -5,6 +5,8 @@ Hãy kết nối, test và cập nhật kết quả về cộng đồng ở các
 
 Cảm ơn bạn.
 
+<img width="866" alt="image" src="https://github.com/user-attachments/assets/a4461456-fe49-4860-a808-bb70acb64a39" />
+
 ### Pleiku
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/17a7cea5-996f-45c8-a761-4a40bccf4794" />
 
