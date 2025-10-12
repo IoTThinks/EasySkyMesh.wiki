@@ -4,8 +4,8 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 
 ### 1. Test kết nối
 * Cách test node vả repeater
-* Hồ Chí Minh: [Node và repeater ở Hồ Chí Minh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-H%E1%BB%93-Ch%C3%AD-Minh)
-* Pleiku: [Node và repeater ở Pleiku](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-Pleiku)
+* [Node và repeater ở Hồ Chí Minh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-H%E1%BB%93-Ch%C3%AD-Minh)
+* [Node và repeater ở Pleiku](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-Pleiku)
 
 ### 2. Thông tin cơ bản
 * Kiến trúc LoRa Mesh và routing
