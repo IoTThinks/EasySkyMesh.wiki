@@ -33,6 +33,30 @@ Bạn nên đánh dấu vị trí repeater để tiện thao tác kiểm tra đ�
 
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/8483ce14-3f8c-493c-accd-a3f0dd52b454" />
 
+#### Chia sẻ vị trí repeater
+Quay lại trang trước và chia sẻ vị trí
+* Nhấn nút Share
+* Chọn Upload to Internet Map
+* Chọn Confirm
+
+<img height="512" alt="image" src="https://github.com/user-attachments/assets/cc649734-eba3-436e-b6fd-fc9b67bcf8a7" />
+
+<img height="512" alt="image" src="https://github.com/user-attachments/assets/1b0502a5-5747-477f-839b-a541acd2e015" />
+
+<img height="512" alt="image" src="https://github.com/user-attachments/assets/997f95b2-fdb2-4662-832b-ecf2b437be61" />
+
+#### Kiểm tra vị trí.
+* Vào menu trên cùng, Tools > Internet Map > Tìm tên repeater của bạn xem có hiện đúng vị trí không.
+* Hoặc bạn có thể tìm tại đây: https://meshcore.co.uk/map.html
+
+<img height="512" alt="image" src="https://github.com/user-attachments/assets/e1e1d8bf-9dd8-40c4-8c08-177480893867" />
+
+<img height="512" alt="image" src="https://github.com/user-attachments/assets/5806df78-564d-401e-ab2b-a2b6dc0f418e" />
+
+
+
+
+
 
 
 
