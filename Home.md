@@ -1,5 +1,5 @@
 Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
-* Hỗ trợ cộng đồng: https://www.facebook.com/groups/iotthinks
+* Cộng đồng LoRa Mesh Vietnam: https://www.facebook.com/groups/iotthinks
 
 ### 1. Test kết nối
 * Cách test node vả repeater
