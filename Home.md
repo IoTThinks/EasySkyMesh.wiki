@@ -5,9 +5,9 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Giai đoạn 3: Triển khai ứng dụng thông minh diện rộng.
 
 ### 1. Test nhanh
-* Hồ Chí Minh: Các node và repeater quan trọng
-* Cách test node
-* Cách test repeater
+* Cách test node vả repeater
+* Hồ Chí Minh: Các node và repeater cần test
+* Pleiku: Các node và repeater cần test
 
 ### 2. Thông tin cơ bản
 * Kiến trúc LoRa Mesh
