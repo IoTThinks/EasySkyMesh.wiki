@@ -4,7 +4,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Giai đoạn 2: Triển khai ứng dụng cảm biến diện rộng.
 * Giai đoạn 3: Triển khai ứng dụng thông minh diện rộng.
 
-### 1. Test nhanh
+### 1. Test kết nối
 * Cách test node vả repeater
 * Hồ Chí Minh: Các node và repeater cần test
 * Pleiku: Các node và repeater cần test
