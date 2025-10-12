@@ -4,7 +4,7 @@ Tần số sử dụng cho mạng LoRa Mesh tại Việt Nam như sau:
 * Băng thông (Bandwidth): 250.9 kHz
 * Spreading factor: 11
 * Coding Rate: 5 (Mặc định). Bạn có thể chỉnh lên 8 để xa hơn 1 chút.
-* Transmit Power: 22 dBm
+* Transmit Power: 14dBm (Khuyến nghị)
 
 ### Thiết lập tần số
 Ở node, thiết lập tần số như sau:
