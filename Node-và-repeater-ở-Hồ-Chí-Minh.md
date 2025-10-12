@@ -5,6 +5,8 @@ Hãy kết nối, test và cập nhật kết quả về cộng đồng ở các
 
 Cảm ơn bạn.
 
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/79f00a7b-1649-45b0-9bf5-fd539b989ae8" />
+
 ### Phú Thọ
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/9d0f967b-3d7d-4e4f-a030-0dfb127552b8" />
 
