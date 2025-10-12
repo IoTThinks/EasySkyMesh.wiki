@@ -1,1 +1,1 @@
-Bạn có thể liên hệ dịch vụ [Hỗ Trợ cho LoRa Mesh](https://iotthinks.com/professional-services/#lora-mesh) hoặc [Hỗ trợ cộng đồng](https://www.facebook.com/groups/iotthinks)
+Bạn có thể liên hệ dịch vụ [Hỗ Trợ cho LoRa Mesh](https://iotthinks.com/professional-services/#lora-mesh) hoặc [Hỗ trợ cộng đồng cho LoRa Mesh](https://www.facebook.com/groups/iotthinks)
