@@ -10,12 +10,12 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Kiến trúc LoRa Mesh
 * Tần số sử dụng
 * Các thiết bị được hỗ trợ
+* Đánh dấu vị trí repeater lên bản đồ Internet
 * Gửi tin cho tất cả mọi người (Public)
 * Gửi tin cho từng cá nhân (Contact)
 * Gửi tin cho nhóm riêng (Private channels)
 
 ### 3. Thông tin chuyên sâu
-* Đánh dấu vị trí repeater lên bản đồ Internet
 * Flash firmware cho node
 * Flash firmware cho repeater
 * Nâng cấp firmware cho repeater qua WiFi
