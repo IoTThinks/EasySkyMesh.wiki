@@ -38,6 +38,8 @@ Tần số sử dụng cho mạng LoRa Mesh tại Việt Nam như sau:
 
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/a492e06b-21e7-4e33-acf6-feaa336a7918" />
 
+<img height="512" alt="image" src="https://github.com/user-attachments/assets/493b1993-9fdf-4d9e-b73f-5e25c5bca434" />
+
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/eacbea47-9359-41e0-b89a-7afb56c35561" />
 
 
