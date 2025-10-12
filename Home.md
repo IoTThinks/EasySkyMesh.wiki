@@ -6,7 +6,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 
 ### 1. Test kết nối
 * Cách test node vả repeater
-* Hồ Chí Minh: Các node và repeater cần test
+* Hồ Chí Minh: [Các node và repeater cần test](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-H%E1%BB%93-Ch%C3%AD-Minh)
 * Pleiku: Các node và repeater cần test
 
 ### 2. Thông tin cơ bản
