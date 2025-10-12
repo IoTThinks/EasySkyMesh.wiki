@@ -12,6 +12,8 @@ Tần số sử dụng cho mạng LoRa Mesh tại Việt Nam như sau:
 * Sau đó bạn nhấn V ở góc trên phải để Lưu 
 * Nhấn Reboot để có hiệu lực
 
+<img height="512" alt="image" src="https://github.com/user-attachments/assets/10d93369-4f85-4178-b86c-d99d444dbd23" />
+
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/bbe1515b-ac0f-4301-9713-01f8327988f9" />
 
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/1d6b60b5-0276-4606-9c6a-0b5f876f1e05" />
