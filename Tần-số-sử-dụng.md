@@ -23,6 +23,12 @@ Tần số sử dụng cho mạng LoRa Mesh tại Việt Nam như sau:
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/89500941-4aba-4515-94d5-001b11c676b1" />
 
 ### Thiết lập tần số cho repeater
+Ở repeater, thiết lập tần số như sau:
+* Dùng điện thoại vào app Meshcore và kết nối vào node. Node phải trong tầm phủ sóng của repeater
+* Nhấn vào repeater cần thiết lập, chọn Manage rồi Đăng Nhập
+* Bạn chọn Settings > Radio Settings. 
+* Chọn nút &#8942; > Chọn Vietnam rồi nhấn V để lưu
+* Nhấn Reboot để có hiệu lực
 
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/d2a87123-23df-4f31-a367-3f087a92e09f" />
 
