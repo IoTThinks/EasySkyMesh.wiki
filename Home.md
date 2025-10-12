@@ -7,7 +7,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Pleiku: [Node và repeater ở Pleiku](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-Pleiku)
 
 ### 2. Thông tin cơ bản
-* Kiến trúc LoRa Mesh
+* Kiến trúc LoRa Mesh và routing
 * Tần số sử dụng
 * Các thiết bị được hỗ trợ
 * Đánh dấu vị trí repeater lên bản đồ Internet
