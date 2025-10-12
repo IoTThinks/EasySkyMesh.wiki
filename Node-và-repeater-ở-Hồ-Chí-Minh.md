@@ -1,6 +1,7 @@
 Hãy kết nối, test và cập nhật kết quả về cộng đồng ở các link sau:
 * Facebook group: https://www.facebook.com/groups/iotthinks
 * Thảo luận tại Github: https://github.com/IoTThinks/LoRaMeshVietnam/discussions
+* Map tổng ở đây: https://meshcore.co.uk/map.html
 
 Cảm ơn bạn.
 
@@ -24,5 +25,11 @@ Cảm ơn bạn.
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/0c25bcc5-dbc7-48e0-905d-e3e7f99e8785" />
 
 ### Gò Vấp
+<img height="348" alt="image" src="https://github.com/user-attachments/assets/f402086a-087d-447c-b30e-81b5b202cb36" />
+
+<img height="348" alt="image" src="https://github.com/user-attachments/assets/b8fee995-2a68-4c5b-99eb-95b81e135372" />
 
 ### Phú Nhuận
+<img height="348" alt="image" src="https://github.com/user-attachments/assets/98e7f6a9-b2ae-4cbc-8e49-afb01cd7975e" />
+
+<img height="348" alt="image" src="https://github.com/user-attachments/assets/5b4f3bfa-6078-4888-97ac-7e56895ee3a4" />
