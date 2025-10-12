@@ -9,7 +9,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 
 ### 2. Thông tin cơ bản
 * Kiến trúc LoRa Mesh và routing
-* Tần số sử dụng
+* [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/T%E1%BA%A7n-s%E1%BB%91-s%E1%BB%AD-d%E1%BB%A5ng)
 * Các thiết bị được hỗ trợ
 * Đánh dấu vị trí repeater lên bản đồ Internet
 * Gửi tin cho tất cả mọi người (Public)
