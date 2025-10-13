@@ -2,15 +2,20 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 * Bạn có thể hỏi mua tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks) hoặc bất cứ shop nào gần bạn.
 * Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks) hoặc đăng kí [Hỗ trợ Pro Mesh Support](https://iotthinks.com/professional-services/#pro-mesh-support)
 
-### Easy SkyMesh repeater and node
-Cấu hình node (màu đỏ bên trái):
+### 1. Easy SkyMesh repeater and node
+Đây là thiết bị phù hợp cho người mới bắt đầu.
+* Được flash sẵn và cấu hình sẵn firmware
+* **Miễn phí** 1 tháng Pro Mesh Support. Chat riêng tư trực tiếp để nhận hỗ trợ.
+* Thiết bị node và repeater có thể flash lại firmware để thay thế vai trò node và repeater
+
+Easy SkyMesh node (màu đỏ bên trái):
 * Thiết bị mang theo người
 * Heltec v3 (LoRa, WiFi, BLE...)
 * Vỏ nhựa đeo chắc chắn
 * Nút nhấn và công tắc pin
 * Pin sạc 18650, 2000-2500mAh
 
-Cấu hình repeater (có tấm năng lượng mặt trời bên phải)
+Easy SkyMesh repeater (có tấm năng lượng mặt trời bên phải)
 * Thiết bị treo lên các điểm cao của tòa nhà hay trên đồi
 * Heltec v3 (LoRa, WiFi, BLE...)
 * Panel năng lượng mặt trời
@@ -22,11 +27,11 @@ Cấu hình repeater (có tấm năng lượng mặt trời bên phải)
 
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/0e031578-a073-47a7-88d2-17c27d1001eb" />
 
-### Các thiết bị dùng ESP32-S3 và LoRa SX1262
+### 2. Các thiết bị dùng ESP32-S3 và LoRa SX1262
 * Heltec v3 
 
-### Các thiết bị dùng NRF52840 và LoRa SX1262
+### 3. Các thiết bị dùng NRF52840 và LoRa SX1262
 * RAK 4631 Starter Kit
 
-### Các thiết bị dùng NRF52840 và LoRa LR1110
+### 4. Các thiết bị dùng NRF52840 và LoRa LR1110
 * Seeed Studio T1000-e
