@@ -1,7 +1,6 @@
 Các thiết bị sau được hỗ trợ chính thức và có thể mua tại Việt Nam.
 * Bạn có thể hỏi mua tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks) hoặc bất cứ shop nào gần bạn.
 * Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks) hoặc đăng kí [Hỗ trợ Pro Mesh Support](https://iotthinks.com/professional-services/#pro-mesh-support)
-* Danh sách thiết bị hỗ trợ sẽ được cập nhật thêm.
 
 ### 1. Easy SkyMesh repeater and node
 Đây là thiết bị phù hợp cho người mới bắt đầu.
@@ -43,3 +42,5 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 
 ### 4. Các thiết bị dùng NRF52840 và LoRa LR1110
 * Seeed Studio T1000-e
+
+Danh sách thiết bị hỗ trợ sẽ được cập nhật thêm.
