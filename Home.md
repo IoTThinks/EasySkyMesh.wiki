@@ -9,7 +9,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * [Node và repeater ở Pleiku](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-Pleiku)
 
 ### 2. Thông tin thiết bị
-* [Các thiết bị được hỗ trợ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/C%C3%A1c-thi%E1%BA%BFt-b%E1%BB%8B-%C4%91%C6%B0%E1%BB%A3c-h%E1%BB%97-tr%E1%BB%A3)
+* [Các thiết bị được hỗ trợ chính thức](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/C%C3%A1c-thi%E1%BA%BFt-b%E1%BB%8B-%C4%91%C6%B0%E1%BB%A3c-h%E1%BB%97-tr%E1%BB%A3-ch%C3%ADnh-th%E1%BB%A9c)
 * Thiết bị LoRa tự chế (DIY)
 
 ### 3. Thông tin cơ bản
