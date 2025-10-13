@@ -9,7 +9,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * [Hà Nội](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/H%C3%A0-N%E1%BB%99i)
 * [Đà Nẵng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/%C4%90%C3%A0-N%E1%BA%B5ng)
 * Quy Nhơn
-* [Pleiku](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-Pleiku)
+* [Pleiku](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Pleiku)
 * Cần Thơ
 
 ### 2. Thông tin thiết bị
