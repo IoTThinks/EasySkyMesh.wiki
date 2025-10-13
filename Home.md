@@ -8,7 +8,9 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * [Node và repeater ở Hồ Chí Minh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-H%E1%BB%93-Ch%C3%AD-Minh)
 * Node và repeater ở Hà Nội
 * Node và repeater ở Đà Nẵng
+* Node và repeater ở Quy Nhơn
 * [Node và repeater ở Pleiku](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-Pleiku)
+* Node và repeater ở Cần Thơ
 
 ### 2. Thông tin thiết bị
 * [Các thiết bị được hỗ trợ chính thức](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/C%C3%A1c-thi%E1%BA%BFt-b%E1%BB%8B-%C4%91%C6%B0%E1%BB%A3c-h%E1%BB%97-tr%E1%BB%A3-ch%C3%ADnh-th%E1%BB%A9c)
