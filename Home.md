@@ -10,7 +10,8 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 
 ### 2. Thông tin thiết bị
 * [Các thiết bị được hỗ trợ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/C%C3%A1c-thi%E1%BA%BFt-b%E1%BB%8B-%C4%91%C6%B0%E1%BB%A3c-h%E1%BB%97-tr%E1%BB%A3)
-* 
+* Hỗ trợ các thiết bị tự chế (DIY)
+
 ### 3. Thông tin cơ bản
 * Kiến trúc LoRa Mesh và routing
 * [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/T%E1%BA%A7n-s%E1%BB%91-s%E1%BB%AD-d%E1%BB%A5ng)
