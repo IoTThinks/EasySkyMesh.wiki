@@ -5,22 +5,23 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 
 ### 1. Test kết nối
 * Cách test node vả repeater
-* [TP Hồ Chí Minh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/TP.-H%E1%BB%93-Ch%C3%AD-Minh)
-* [Hà Nội](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/H%C3%A0-N%E1%BB%99i)
-* [Đà Nẵng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/%C4%90%C3%A0-N%E1%BA%B5ng)
+* [TP Hồ Chí Minh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/TP.-Hồ-Chí-Minh)
+* [Hà Nội](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Hà-Nội)
+* [Đà Nẵng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đà-Nẵng)
 * Quy Nhơn
 * [Pleiku](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Pleiku)
 * Cần Thơ
 
 ### 2. Thông tin thiết bị
-* [Các thiết bị được hỗ trợ chính thức](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/C%C3%A1c-thi%E1%BA%BFt-b%E1%BB%8B-%C4%91%C6%B0%E1%BB%A3c-h%E1%BB%97-tr%E1%BB%A3-ch%C3%ADnh-th%E1%BB%A9c)
+* [Các thiết bị được hỗ trợ chính thức](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Các-thiết-bị-được-hỗ-trợ-chính-thức)
 * Thiết bị LoRa tự chế (DIY)
 
 ### 3. Thông tin cơ bản
 * Kiến trúc LoRa Mesh và routing
-* [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/T%E1%BA%A7n-s%E1%BB%91-s%E1%BB%AD-d%E1%BB%A5ng)
+* [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Tần-số-sử-dụng)
 * Cấu hình Node
-* [Cấu hình Repeater và đánh dấu vị trí repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đánh-dấu-vị-trí-repeater-lên-bản-đồ)
+* Cấu hình Repeater
+* [Đánh dấu vị trí repeater lên bản đồ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đánh-dấu-vị-trí-repeater-lên-bản-đồ)
 * Gửi tin cho tất cả mọi người (Public)
 * Gửi tin cho từng cá nhân (Contact)
 * Gửi tin cho nhóm riêng (Private channels)
