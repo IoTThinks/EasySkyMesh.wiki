@@ -6,7 +6,7 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 ### 1. Easy SkyMesh repeater and node
 Đây là thiết bị phù hợp cho người mới bắt đầu.
 * Được flash sẵn và cấu hình sẵn firmware
-* **Miễn phí** 1 tháng Pro Mesh Support. Chat riêng tư trực tiếp để nhận hỗ trợ.
+* **Miễn phí** 1 tháng Pro Mesh Support (trị giá 1.2 triệu VND). Chat riêng tư trực tiếp để nhận hỗ trợ cá nhân.
 * Thiết bị node và repeater có thể flash lại firmware để thay thế vai trò node và repeater
 
 Easy SkyMesh node (màu đỏ bên trái):
