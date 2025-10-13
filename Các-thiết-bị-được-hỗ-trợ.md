@@ -1,0 +1,1 @@
+Các thiết bị được hỗ trợ
