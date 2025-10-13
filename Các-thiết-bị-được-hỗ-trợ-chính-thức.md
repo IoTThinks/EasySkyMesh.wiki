@@ -33,6 +33,7 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 * Qua chat riêng tư trực tiếp
 * Hỏi đáp
 * Thứ 2 đến thứ 7, 9h sáng-6h chiều, trong vòng 8 tiếng.
+* Trị giá 1.2 triệu VND (49 USD)
 
 ### 2. Các thiết bị dùng ESP32-S3 và LoRa SX1262
 * Heltec v3 
