@@ -8,17 +8,19 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * [Node và repeater ở Hồ Chí Minh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-H%E1%BB%93-Ch%C3%AD-Minh)
 * [Node và repeater ở Pleiku](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Node-v%C3%A0-repeater-%E1%BB%9F-Pleiku)
 
-### 2. Thông tin cơ bản
+### 2. Thông tin thiết bị
+* [Các thiết bị được hỗ trợ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/C%C3%A1c-thi%E1%BA%BFt-b%E1%BB%8B-%C4%91%C6%B0%E1%BB%A3c-h%E1%BB%97-tr%E1%BB%A3)
+* 
+### 3. Thông tin cơ bản
 * Kiến trúc LoRa Mesh và routing
 * [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/T%E1%BA%A7n-s%E1%BB%91-s%E1%BB%AD-d%E1%BB%A5ng)
-* Các thiết bị được hỗ trợ
 * Cấu hình Node
 * [Cấu hình Repeater và đánh dấu vị trí repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/C%E1%BA%A5u-h%C3%ACnh-Repeater-v%C3%A0-%C4%91%C3%A1nh-d%E1%BA%A5u-v%E1%BB%8B-tr%C3%AD-repeater)
 * Gửi tin cho tất cả mọi người (Public)
 * Gửi tin cho từng cá nhân (Contact)
 * Gửi tin cho nhóm riêng (Private channels)
 
-### 3. Thông tin chuyên sâu
+### 4. Thông tin nâng cao
 * Flash firmware cho node
 * Flash firmware cho repeater
 
