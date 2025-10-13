@@ -45,4 +45,4 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 ### 4. Các thiết bị dùng NRF52840 và LoRa LR1110
 * Seeed Studio T1000-e
 
-Danh sách thiết bị hỗ trợ sẽ được cập nhật thêm.
+Danh sách thiết bị hỗ trợ sẽ luôn được cập nhật thêm.
