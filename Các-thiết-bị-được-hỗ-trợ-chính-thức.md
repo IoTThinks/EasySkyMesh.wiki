@@ -36,15 +36,13 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 * Trị giá 1.2 triệu VND (49 USD)
 
 ### 2. Các thiết bị dùng ESP32-S3 và LoRa SX1262
-Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks) hoặc đăng kí [Hỗ trợ Pro Mesh Support](https://iotthinks.com/professional-services/#pro-mesh-support)
 * Heltec v3 
+* LilyGo T3 S3 (SX126x)
 
 ### 3. Các thiết bị dùng NRF52840 và LoRa SX1262
-Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks) hoặc đăng kí [Hỗ trợ Pro Mesh Support](https://iotthinks.com/professional-services/#pro-mesh-support)
 * RAK 4631 Starter Kit
 
 ### 4. Các thiết bị dùng NRF52840 và LoRa LR1110
-Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks) hoặc đăng kí [Hỗ trợ Pro Mesh Support](https://iotthinks.com/professional-services/#pro-mesh-support)
 * Seeed Studio T1000-e
 
 Danh sách thiết bị hỗ trợ sẽ được cập nhật thêm.
