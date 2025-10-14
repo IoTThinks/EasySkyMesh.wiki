@@ -41,6 +41,8 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 
 ### 3. Các thiết bị dùng NRF52840 và LoRa SX1262
 * RAK 4631 Starter Kit
+* Lilygo T-Echo
+* Lilygo T-Deck Pro, Plus và Pager
 
 ### 4. Các thiết bị dùng NRF52840 và LoRa LR1110
 * Seeed Studio T1000-e
