@@ -4,10 +4,10 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Thảo luận tại Github: https://github.com/IoTThinks/LoRaMeshVietnam/discussions
 
 ### 1. Test kết nối
-* Cách test node 
-* Cách test repeater
-* Cách test kết nối giữa node và repeater
-* Cách test kết nối giữa repeater và repeater
+* Truy cập node 
+* Truy cập repeater
+* Test kết nối giữa node và repeater
+* Test kết nối giữa repeater và repeater
 * [TP Hồ Chí Minh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/TP.-Hồ-Chí-Minh)
 * [Hà Nội](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Hà-Nội)
 * [Đà Nẵng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đà-Nẵng)
