@@ -54,6 +54,6 @@ Các thiết bị này không hỗ trợ WiFi và sẽ tiết kiệm pin hơn. G
 
 ### 4. Các thiết bị dùng NRF52840 và LoRa LR1110
 Các thiết bị này không hỗ trợ WiFi và sẽ tiết kiệm pin hơn. Giá chưa bao gồm Pro Mesh Support (tùy chọn).
-* Seeed Studio T1000-e: Mua tại [SededStudio.com](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
+* Seeed Studio T1000-e: Mua tại [SeeedStudio.com](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
 
 Hãy mua thiết bị và nhập mạng cộng đồng LoRa Mesh Vietnam.
