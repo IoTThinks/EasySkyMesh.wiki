@@ -53,6 +53,7 @@ Các thiết bị này không hỗ trợ WiFi và sẽ tiết kiệm pin hơn. G
 * Lilygo T-Deck Pro, Plus và Pager: Mua tại [Shopee Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
 
 ### 4. Các thiết bị dùng NRF52840 và LoRa LR1110
+Các thiết bị này không hỗ trợ WiFi và sẽ tiết kiệm pin hơn. Giá chưa bao gồm Pro Mesh Support (tùy chọn).
 * Seeed Studio T1000-e
 
 Hãy mua thiết bị và nhập mạng cộng đồng LoRa Mesh Vietnam.
