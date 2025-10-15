@@ -37,10 +37,9 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 * Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/)
 * Kỹ sư LoRa Mesh sẽ hỗ trợ và trả lời các câu hỏi về LoRa Mesh
 * Chỉ dành cho cá nhân
-* Qua chat riêng tư trực tiếp
+* Hỗ trợ qua chat riêng tư trực tiếp
 * Hỏi đáp
 * Thứ 2 đến thứ 7, 9h sáng-6h chiều, trong vòng 8 tiếng.
-* Trị giá 1.2 triệu VND (49 USD)
 
 ### 2. Các thiết bị dùng ESP32-S3 và LoRa SX1262
 Giá chưa bao gồm Pro Mesh Support.
