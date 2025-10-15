@@ -13,7 +13,8 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/0e031578-a073-47a7-88d2-17c27d1001eb" />
 
-#### Easy SkyMesh node (màu đỏ bên trái): 1.1 triệu/node
+#### Easy SkyMesh node (màu đỏ bên trái): 
+* Giá 1.1 triệu/node
 * Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/)
 * Thiết bị mang theo người
 * Heltec v3 (LoRa, WiFi, BLE...)
@@ -21,7 +22,8 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 * Nút nhấn và công tắc pin
 * Pin sạc 18650, 2000-2500mAh
 
-#### Easy SkyMesh repeater (có tấm năng lượng mặt trời bên phải): 1.1 triệu/repeater
+#### Easy SkyMesh repeater (có tấm năng lượng mặt trời bên phải): 
+* Giá 1.1 triệu/repeater
 * Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/)
 * Thiết bị treo lên các điểm cao của tòa nhà hay trên đồi
 * Heltec v3 (LoRa, WiFi, BLE...)
