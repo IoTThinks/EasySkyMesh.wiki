@@ -4,7 +4,7 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 
 ### 1. Easy SkyMesh repeater and node
 Đây là thiết bị phù hợp cho người mới bắt đầu.
-* Chat và mua tại [IoTThinks.com](https://iotthinks.com/)
+* Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/)
 * Được flash sẵn và cấu hình sẵn firmware
 * **Miễn phí** 1 tháng Pro Mesh Support (trị giá 1.2 triệu VND). Chat riêng tư trực tiếp để nhận hỗ trợ cá nhân.
 * Thiết bị node và repeater có thể flash lại firmware để thay thế vai trò node và repeater
@@ -14,6 +14,7 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/0e031578-a073-47a7-88d2-17c27d1001eb" />
 
 #### Easy SkyMesh node (màu đỏ bên trái): 1.1 triệu/node
+* Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/)
 * Thiết bị mang theo người
 * Heltec v3 (LoRa, WiFi, BLE...)
 * Vỏ nhựa đeo chắc chắn
@@ -21,6 +22,7 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 * Pin sạc 18650, 2000-2500mAh
 
 #### Easy SkyMesh repeater (có tấm năng lượng mặt trời bên phải): 1.1 triệu/repeater
+* Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/)
 * Thiết bị treo lên các điểm cao của tòa nhà hay trên đồi
 * Heltec v3 (LoRa, WiFi, BLE...)
 * Panel năng lượng mặt trời
