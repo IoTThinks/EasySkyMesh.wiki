@@ -1,2 +1,2 @@
-Để nhận trợ giúp thêm, bạn có thể nhận [Hỗ trợ cộng đồng cho LoRa Mesh](https://www.facebook.com/groups/iotthinks) hoặc đăng kí dịch vụ [Hỗ Trợ cho LoRa Mesh](https://iotthinks.com/professional-services/#lora-mesh). <br/>
+Để nhận trợ giúp thêm, bạn có thể hỏi tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks) hoặc đăng kí [Hỗ Trợ cho LoRa Mesh](https://iotthinks.com/professional-services/#lora-mesh). <br/>
 Cảm ơn bạn đã tham gia LoRa Mesh tại Việt Nam.
