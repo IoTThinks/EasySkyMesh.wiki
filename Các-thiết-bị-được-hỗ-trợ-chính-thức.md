@@ -4,6 +4,7 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 
 ### 1. Easy SkyMesh repeater and node
 Đây là thiết bị phù hợp cho người mới bắt đầu.
+* Chat và mua tại [IoTThinks.com](https://iotthinks.com/)
 * Được flash sẵn và cấu hình sẵn firmware
 * **Miễn phí** 1 tháng Pro Mesh Support (trị giá 1.2 triệu VND). Chat riêng tư trực tiếp để nhận hỗ trợ cá nhân.
 * Thiết bị node và repeater có thể flash lại firmware để thay thế vai trò node và repeater
@@ -37,15 +38,15 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 
 ### 2. Các thiết bị dùng ESP32-S3 và LoRa SX1262
 Giá chưa bao gồm Pro Mesh Support.
-* Heltec v3: **750K đồng/bo**.
-* LilyGo T3 S3 (SX126x)
+* Heltec v3: **750K đồng/bo**. Chat và mua tại [IoTThinks.com](https://iotthinks.com/)
+* LilyGo T3 S3 (SX126x): Mua tại [Shopee Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
 
 ### 3. Các thiết bị dùng NRF52840 và LoRa SX1262
-* RAK 4631 Starter Kit
-* Lilygo T-Echo
-* Lilygo T-Deck Pro, Plus và Pager
+* RAK 4631 Starter Kit: Mua tại [RAK Wireless](https://iotthinks.com/buy/WisMesh-RAK4631-Starter-Kit). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
+* Lilygo T-Echo: Mua tại [Shopee Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
+* Lilygo T-Deck Pro, Plus và Pager: Mua tại [Shopee Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
 
 ### 4. Các thiết bị dùng NRF52840 và LoRa LR1110
 * Seeed Studio T1000-e
 
-Danh sách thiết bị hỗ trợ sẽ luôn được cập nhật thêm.
+Hãy mua thiết bị và nhập mạng cộng đồng LoRa Mesh Vietnam.
