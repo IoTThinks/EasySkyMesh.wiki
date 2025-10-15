@@ -42,11 +42,12 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 * Thứ 2 đến thứ 7, 9h sáng-6h chiều, trong vòng 8 tiếng.
 
 ### 2. Các thiết bị dùng ESP32-S3 và LoRa SX1262
-Giá chưa bao gồm Pro Mesh Support.
+Các thiết bị này sẽ có hỗ trợ WiFi. Giá chưa bao gồm Pro Mesh Support (tùy chọn).
 * Heltec v3: **750K đồng/bo**. Chat và mua tại [IoTThinks.com](https://iotthinks.com/)
 * LilyGo T3 S3 (SX126x): Mua tại [Shopee Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
 
 ### 3. Các thiết bị dùng NRF52840 và LoRa SX1262
+Các thiết bị này không hỗ trợ WiFi và sẽ tiết kiệm pin hơn. Giá chưa bao gồm Pro Mesh Support (tùy chọn).
 * RAK 4631 Starter Kit: Mua tại [RAK Wireless](https://iotthinks.com/buy/WisMesh-RAK4631-Starter-Kit). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
 * Lilygo T-Echo: Mua tại [Shopee Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
 * Lilygo T-Deck Pro, Plus và Pager: Mua tại [Shopee Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
