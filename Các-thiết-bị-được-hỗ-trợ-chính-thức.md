@@ -32,7 +32,9 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 * Pin sạc Li-ion 2500mAh
 * Hộp nhựa chống nước
 
-#### Hỗ trợ Pro Mesh Support miễn phí 1 tháng (Kể từ ngày nhận hàng)
+#### Hỗ trợ Pro Mesh Support
+* Giá 1.2 triệu/tháng (kể từ ngày nhận hàng). **Miễn phí 1 tháng** cho thiết bị Easy SkyMesh node và repeater.
+* Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/)
 * Kỹ sư LoRa Mesh sẽ hỗ trợ và trả lời các câu hỏi về LoRa Mesh
 * Chỉ dành cho cá nhân
 * Qua chat riêng tư trực tiếp
