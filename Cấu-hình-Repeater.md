@@ -1,11 +1,8 @@
 Sau khi flash firmware cho repeater, chúng ta cần cấu hình repeater.
 * Hướng dẫn [Flash firmware cho repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-cho-repeater)
 
-## Cấu hình Repeater
-* Nhấn Configure via USB ở đây
-<img height="512" alt="image" src="https://github.com/user-attachments/assets/db07bdcc-f319-4816-8a81-ba05d3d4e677" />
-
-* Hoặc nhấn Repeater Setup trang https://flasher.meshcore.co.uk/
+## 1. Cấu hình Repeater
+* Nhấn Repeater Setup trang https://flasher.meshcore.co.uk/
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/e98a8640-790b-4ec9-8950-2214021a3db6" />
 
 * Nhấn Connect
@@ -27,9 +24,11 @@ Sau khi flash firmware cho repeater, chúng ta cần cấu hình repeater.
 * Chọn và nhấn Set Location
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/87495806-ae46-4d04-b906-9b2214ee73f4" />
 
+## 2. Thiết lập Admin Password
 * Thiết lập Admin Password. Cái này rất quan trọng cho việc quản trị Repeater từ xa sau này.
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/496c1dd3-dca6-45bd-8831-d45463f494fc" />
 
+## 3. Thiết lập thông số Radio
 * Thiết lập thông số Radio. Cái này rất quan trọng cho việc kết nối.
 * Ở ô Preset, chọn Vietnam
 * Nhấn Save Settings
