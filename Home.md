@@ -21,7 +21,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Kiến trúc LoRa Mesh và routing
 * [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Tần-số-sử-dụng)
 * Cấu hình Node
-* Cấu hình Repeater
+* [Cấu hình Repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Cấu-hình-Repeater)
 * [Đánh dấu vị trí repeater lên bản đồ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đánh-dấu-vị-trí-repeater-lên-bản-đồ)
 * Gửi tin cho tất cả mọi người (Public)
 * Gửi tin cho từng cá nhân (Contact)
