@@ -43,16 +43,15 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 
 ### 2. Các thiết bị dùng ESP32-S3 và LoRa SX1262
 Các thiết bị này sẽ có hỗ trợ WiFi.
-* LilyGo T3 S3 (SX126x): Mua tại [Shopee Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
+* Shopee Robocentury: [LilyGo T3 S3 (SX126x)](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T3-S3-Epaper-SX1262-915mhz-i.882588972.28642775062), [Lilygo T-Deck Plus](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Plus-i.882588972.40423730095), [Lilygo T-Deck Pro](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Plus-i.882588972.40423730095)
 
 ### 3. Các thiết bị dùng NRF52840 và LoRa SX1262
 Các thiết bị này không hỗ trợ WiFi và sẽ tiết kiệm pin hơn.
-* RAK 4631 Starter Kit: Mua tại [RAK Wireless](https://iotthinks.com/buy/WisMesh-RAK4631-Starter-Kit). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
-* Lilygo T-Echo: Mua tại [Shopee Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
-* Lilygo T-Deck Pro, Plus và Pager: Mua tại [Shopee Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
+* RAK Wireless: [RAK 4631 Starter Kit](https://iotthinks.com/buy/WisMesh-RAK4631-Starter-Kit). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
+* Shopee Robocentury: [T-Echo](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T-Echo-NRF58240-BME-GNSS-SX1262-915-mhz-i.882588972.41073562721)
 
 ### 4. Các thiết bị dùng NRF52840 và LoRa LR1110
 Các thiết bị này không hỗ trợ WiFi và sẽ tiết kiệm pin hơn.
-* Seeed Studio T1000-e: Mua tại [SeeedStudio.com](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
+* SeeedStudio: [T1000-e](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
 
 Hãy mua thiết bị và nhập mạng cộng đồng LoRa Mesh Vietnam.
