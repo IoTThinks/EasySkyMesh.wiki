@@ -52,7 +52,7 @@ Hướng dẫn này giúp flash firmware cho repeater
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/87495806-ae46-4d04-b906-9b2214ee73f4" />
 
 * Thiết lập Admin Password. Cái này rất quan trọng cho việc quản trị Repeater từ xa sau này.
-<img width="1253" height="1004" alt="image" src="https://github.com/user-attachments/assets/496c1dd3-dca6-45bd-8831-d45463f494fc" />
+<img height="512" alt="image" src="https://github.com/user-attachments/assets/496c1dd3-dca6-45bd-8831-d45463f494fc" />
 
 * Thiết lập thông số Radio. Cái này rất quan trọng cho việc kết nối.
 * Ở ô Preset, chọn Vietnam
