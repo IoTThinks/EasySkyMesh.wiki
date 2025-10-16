@@ -43,7 +43,7 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 
 ### 2. Các thiết bị dùng ESP32-S3 và LoRa SX1262
 Các thiết bị này sẽ có hỗ trợ WiFi.
-* Shopee Robocentury: [LilyGo T3 S3 (SX126x)](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T3-S3-Epaper-SX1262-915mhz-i.882588972.28642775062), [Lilygo T-Deck Plus](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Plus-i.882588972.40423730095), [Lilygo T-Deck Pro](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Plus-i.882588972.40423730095)
+* Shopee Robocentury: [LilyGo T3 S3 (SX126x)](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T3-S3-Epaper-SX1262-915mhz-i.882588972.28642775062), [Lilygo T-Deck Plus](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Plus-i.882588972.40423730095), [Lilygo T-Deck Pro](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Pro-i.882588972.26842805970)
 
 ### 3. Các thiết bị dùng NRF52840 và LoRa SX1262
 Các thiết bị này không hỗ trợ WiFi và sẽ tiết kiệm pin hơn.
