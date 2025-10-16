@@ -27,19 +27,19 @@ Nếu flash thành công sẽ hiện như sau
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/0c5844be-e005-4d91-a59c-1b2b82d1730e" />
 
 ## 3. Cấu hình Repeater
-* Nhấn Configure via USB ở đây
+Nhấn Configure via USB ở đây
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/db07bdcc-f319-4816-8a81-ba05d3d4e677" />
 
-* Hoặc nhấn Repeater Setup trang https://flasher.meshcore.co.uk/
+Hoặc nhấn Repeater Setup trang https://flasher.meshcore.co.uk/
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/e98a8640-790b-4ec9-8950-2214021a3db6" />
 
-* Nhấn Connect
+Nhấn Connect
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/be525959-2a15-4eb7-b44a-970e92d1945a" />
 
-* Nhấn Connect. Nếu nhấn vài lần báo lỗi thì nên F5 trang web và thử lại
+Nhấn Connect. Nếu nhấn vài lần báo lỗi thì nên F5 trang web và thử lại
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/bc3f3de6-2a68-42ba-ace2-6f75337a0ff3" />
 
-* Hiện trang cấu hình repeater
+Hiện trang cấu hình repeater
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/0d40f6e6-6d11-45ba-9853-0a82431f982d" />
 
 
