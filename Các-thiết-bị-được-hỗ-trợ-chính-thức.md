@@ -4,7 +4,7 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 
 ### 1. Easy SkyMesh repeater and node
 Đây là thiết bị phù hợp cho người mới bắt đầu.
-* Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/)
+* Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/) (Hồ Chí Minh)
 * Được flash sẵn và cấu hình sẵn firmware
 * **Miễn phí** 1 tháng Pro Mesh Support (trị giá 1.2 triệu VND). Chat riêng tư trực tiếp để nhận hỗ trợ cá nhân.
 * Thiết bị node và repeater có thể flash lại firmware để thay thế vai trò node và repeater
@@ -43,16 +43,16 @@ Các thiết bị sau được hỗ trợ chính thức và có thể mua tại 
 
 ### 2. Các thiết bị dùng ESP32-S3 và LoRa SX1262
 Các thiết bị này sẽ có hỗ trợ WiFi.
-* Shopee Robocentury: [LilyGo T3 S3 (SX126x)](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T3-S3-Epaper-SX1262-915mhz-i.882588972.28642775062)
+* Shopee Robocentury (Hà Nội): [LilyGo T3 S3 (SX126x)](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T3-S3-Epaper-SX1262-915mhz-i.882588972.28642775062)
 
 ### 3. Các thiết bị dùng ESP32-S3 và LoRa SX1262 có bàn phím
 Các thiết bị này sẽ có bàn phím, dùng firmware riêng và hoạt động độc lập với điện thoại
-* Shopee Robocentury: [Lilygo T-Deck Plus](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Plus-i.882588972.40423730095), [Lilygo T-Deck Pro](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Pro-i.882588972.26842805970)
+* Shopee Robocentury (Hà Nội): [Lilygo T-Deck Plus](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Plus-i.882588972.40423730095), [Lilygo T-Deck Pro](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Pro-i.882588972.26842805970)
 
 ### 4. Các thiết bị dùng NRF52840 và LoRa SX1262
 Các thiết bị này không hỗ trợ WiFi và tiết kiệm pin hơn.
 * RAK Wireless: [RAK 4631 Starter Kit](https://iotthinks.com/buy/WisMesh-RAK4631-Starter-Kit). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
-* Shopee Robocentury: [T-Echo](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T-Echo-NRF58240-BME-GNSS-SX1262-915-mhz-i.882588972.41073562721)
+* Shopee Robocentury (Hà Nội): [T-Echo](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T-Echo-NRF58240-BME-GNSS-SX1262-915-mhz-i.882588972.41073562721)
 
 ### 5. Các thiết bị dùng NRF52840 và LoRa LR1110
 Các thiết bị này không hỗ trợ WiFi và tiết kiệm pin hơn.
