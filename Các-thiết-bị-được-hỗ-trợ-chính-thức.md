@@ -49,13 +49,13 @@ Các thiết bị này sẽ có hỗ trợ WiFi.
 Các thiết bị này sẽ có bàn phím, dùng firmware riêng và hoạt động độc lập với điện thoại
 * Shopee Robocentury: [Lilygo T-Deck Plus](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Plus-i.882588972.40423730095), [Lilygo T-Deck Pro](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Pro-i.882588972.26842805970)
 
-### 3. Các thiết bị dùng NRF52840 và LoRa SX1262
-Các thiết bị này không hỗ trợ WiFi và sẽ tiết kiệm pin hơn.
+### 4. Các thiết bị dùng NRF52840 và LoRa SX1262
+Các thiết bị này không hỗ trợ WiFi và tiết kiệm pin hơn.
 * RAK Wireless: [RAK 4631 Starter Kit](https://iotthinks.com/buy/WisMesh-RAK4631-Starter-Kit). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
 * Shopee Robocentury: [T-Echo](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T-Echo-NRF58240-BME-GNSS-SX1262-915-mhz-i.882588972.41073562721)
 
-### 4. Các thiết bị dùng NRF52840 và LoRa LR1110
-Các thiết bị này không hỗ trợ WiFi và sẽ tiết kiệm pin hơn.
+### 5. Các thiết bị dùng NRF52840 và LoRa LR1110
+Các thiết bị này không hỗ trợ WiFi và tiết kiệm pin hơn.
 * SeeedStudio: [T1000-e](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
 
 Hãy mua thiết bị và nhập mạng cộng đồng LoRa Mesh Vietnam.
