@@ -68,6 +68,11 @@ Hướng dẫn này giúp flash firmware cho repeater
 * Nhấn Send Advert vài lần để node bên cạnh thêm repeater này vào danh sách contact
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/81706baa-5781-4c3a-9c51-afe72b29cc6e" />
 
+* Vào app Meshcore, kết nối với 1 node gần repeater. 
+* Trong Contacts, chọn repeater > Manage > Xem truy cập được repeater với admin password khi nãy không.
+
+Done.
+
 
 
 
