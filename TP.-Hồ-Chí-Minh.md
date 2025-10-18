@@ -15,9 +15,7 @@ Cảm ơn bạn.
 ### Sài Gòn
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/ef4a4403-4e89-4828-b6a5-ca2aa669e80f" />
 
-<img height="348" alt="image" src="https://github.com/user-attachments/assets/7ed5fcc7-2d49-42fd-a51a-065e5b889f92" />
-
-<img height="348" alt="image" src="https://github.com/user-attachments/assets/f712e428-0263-455a-91ec-8475be003c47" />
+<img height="348" alt="image" src="https://github.com/user-attachments/assets/bfedcfea-f4f2-442f-b497-4c14cb66ae6e" />
 
 ### Tân Sơn Nhì
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/e11f87eb-0a7c-4e3c-a57b-d9c03f724cef" />
