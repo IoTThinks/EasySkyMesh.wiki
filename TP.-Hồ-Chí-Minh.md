@@ -12,6 +12,8 @@ Cảm ơn bạn.
 
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/b53c6508-a224-470d-9a26-f6dfe2204a08" />
 
+<img height="348" alt="image" src="https://github.com/user-attachments/assets/e8442abc-aa93-4e3b-852e-f77eadce6231" />
+
 ### Sài Gòn
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/ef4a4403-4e89-4828-b6a5-ca2aa669e80f" />
 
