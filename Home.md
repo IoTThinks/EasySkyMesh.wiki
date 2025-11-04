@@ -31,7 +31,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * [Flash firmware cho repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-cho-repeater)
 
 ### 5. Firmware riêng
-* Flash firmware riêng cho node và repeater
+* [Flash firmware riêng cho node và repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-riêng-cho-node-và-repeater)
 
 
 
