@@ -2,7 +2,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Trang chủ: https://github.com/IoTThinks/LoRaMeshVietnam
 * Facebook group: https://www.facebook.com/groups/iotthinks
 
-### 1. Test kết nối
+### 1. Vị trí mạng lưới LoRa Mesh
 * Test kết nối giữa node và repeater
 * Test kết nối giữa repeater và repeater
 * [TP Hồ Chí Minh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/TP.-Hồ-Chí-Minh)
