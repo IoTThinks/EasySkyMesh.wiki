@@ -24,6 +24,6 @@ Cảm ơn bạn.
 ### Phú Nhuận
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/5b4f3bfa-6078-4888-97ac-7e56895ee3a4" />
 
-### CV Gia Định - P. Hạnh Thông
+### CV Gia Định
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/a9cf4032-0403-4995-82f9-ccaf8c57a957" />
 
