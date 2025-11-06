@@ -25,6 +25,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Gửi tin cho tất cả mọi người (Public)
 * Gửi tin cho từng cá nhân (Contact)
 * Gửi tin cho nhóm riêng (Private channels)
+* [Hướng dẫn sử dụng cho các node T-Deck](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md#4-t-deck-related)
 
 ### 4. Thông tin nâng cao
 * Flash firmware cho node
