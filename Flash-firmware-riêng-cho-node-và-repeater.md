@@ -1,5 +1,4 @@
-Cách flash firmware riêng cho node và repeater
-* Nơi download firmware riêng: [firmware](https://github.com/IoTThinks/LoRaMeshVietnam/tree/main/firmware)
+Cách flash firmware riêng cho node và repeater có tính năng riêng và mới nhất.
 
 # Download firmware
 * Download file bin tương ứng với board tại link [firmware](https://github.com/IoTThinks/LoRaMeshVietnam/tree/main/firmware).
