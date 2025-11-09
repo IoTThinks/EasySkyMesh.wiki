@@ -1,4 +1,5 @@
 Cách flash firmware riêng cho node và repeater có tính năng riêng và mới nhất.
+* Được hỗ trợ bởi IoTThinks.com và cộng đồng LoRa Mesh Vietnam.
 
 # Download firmware
 * Download file bin tương ứng với board tại link [firmware](https://github.com/IoTThinks/LoRaMeshVietnam/tree/main/firmware).
