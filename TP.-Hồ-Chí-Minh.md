@@ -16,7 +16,7 @@ Cảm ơn bạn.
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/b617850a-e680-4906-be0b-1f08ca75d4ce" />
 
 ### Tân Sơn Nhì
-<img height="348" alt="image" src="https://github.com/user-attachments/assets/0c25bcc5-dbc7-48e0-905d-e3e7f99e8785" />
+<img height="348" alt="image" src="https://github.com/user-attachments/assets/cd0092d3-6ff3-4ede-aac4-f658f0ac7fce" />
 
 ### Gò Vấp
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/b8fee995-2a68-4c5b-99eb-95b81e135372" />
