@@ -11,7 +11,7 @@ Cảm ơn bạn.
 
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/b617850a-e680-4906-be0b-1f08ca75d4ce" />
 
-<img height="348" alt="image" src="https://github.com/user-attachments/assets/cd0092d3-6ff3-4ede-aac4-f658f0ac7fce" />
+<img height="348" alt="image" src="https://github.com/user-attachments/assets/701b5e46-3bea-4ee8-9115-ca2adc22cfac" />
 
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/b8fee995-2a68-4c5b-99eb-95b81e135372" />
 
