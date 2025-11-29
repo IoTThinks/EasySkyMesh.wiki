@@ -12,9 +12,11 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * [Pleiku](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Pleiku)
 * Cần Thơ
 
-### 2. Thông tin thiết bị
+### 2. Hướng dẫn sử dụng nhanh
 * [Các thiết bị được hỗ trợ chính thức](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Các-thiết-bị-được-hỗ-trợ-chính-thức)
 * Thiết bị LoRa tự chế (DIY)
+* Sử dụng Repeater
+* Sử dụng Node
 
 ### 3. Thông tin cơ bản
 * Kiến trúc LoRa Mesh và routing
