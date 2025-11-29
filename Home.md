@@ -8,9 +8,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * [TP Hồ Chí Minh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/TP.-Hồ-Chí-Minh)
 * [Hà Nội](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Hà-Nội)
 * [Đà Nẵng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đà-Nẵng)
-* Quy Nhơn
 * [Pleiku](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Pleiku)
-* Cần Thơ
 
 ### 2. Hướng dẫn sử dụng nhanh
 * [Các thiết bị được hỗ trợ chính thức](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Các-thiết-bị-được-hỗ-trợ-chính-thức)
