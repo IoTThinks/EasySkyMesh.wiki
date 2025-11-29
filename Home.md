@@ -16,7 +16,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Sử dụng Repeater
 * Sử dụng Node
 
-### 3. Thông tin cơ bản
+### 3. Cấu hình
 * Kiến trúc LoRa Mesh và routing
 * [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Tần-số-sử-dụng)
 * Cấu hình Node
@@ -27,11 +27,9 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Gửi tin cho nhóm riêng (Private channels)
 * [Hướng dẫn sử dụng cho các node T-Deck](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md#4-t-deck-related)
 
-### 4. Thông tin nâng cao
+### 4. Flash firmware
 * Flash firmware cho node
 * [Flash firmware cho repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-cho-repeater)
-
-### 5. Firmware riêng
 * [Flash firmware riêng cho node và repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-riêng-cho-node-và-repeater)
 
 
