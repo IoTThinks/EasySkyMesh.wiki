@@ -1,6 +1,6 @@
 Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
-* Trang chủ: https://github.com/IoTThinks/LoRaMeshVietnam
-* Facebook group: https://www.facebook.com/groups/iotthinks
+* [Trang chủ](https://github.com/IoTThinks/EasySkyMesh)
+* [Facebook group](https://www.facebook.com/groups/iotthinks)
 
 ### 1. Thông tin chung
 * [Mạng LoRa Mesh và ứng dụng chat / cảm biến diện rộng](https://github.com/IoTThinks/EasySkyMesh/wiki/Mạng-LoRa-Mesh-và-ứng-dụng-chat---cảm-biến-diện-rộng)
