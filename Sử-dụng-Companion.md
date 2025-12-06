@@ -27,6 +27,17 @@ Companion là thiết bị kết nối với MeshCore app trên điện thoại 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/007883f3-bbef-49c3-9568-af5b2437efcc" />
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/b2f7bff3-d37e-4fcb-8571-71aa07bc3020" />
 
-## Sử dụng nhanh
+## Giới thiệu nhanh
+* Sau khi login, ban đầu danh sách Contacts chứa các Companion, Repeater và Room Server còn trống. Việc này là bình thường.
+* Nhấn nút Advert, chọn Advert > Flooded Routed, nhấn vài lần để phát tin cho các thiết bị mesh khác xung quanh biết.
+* Một lát sau, các thiết bị khác sẽ gửi Advert và companion của bạn sẽ tự thêm vào Contact.
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/d2dbd8a7-a653-499e-a134-b8e01096570c" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/a03711a3-b475-41db-b783-e2b3deaca36b" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/7928d3e0-aa66-4a0a-acb5-6a7ae8e722f4" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/f6fbad3b-7104-4f79-921c-fd699b86f91b" />
+
+
+
+
 
 
