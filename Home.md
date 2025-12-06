@@ -9,8 +9,8 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 ### 2. Hướng dẫn sử dụng nhanh
 * [Các thiết bị được hỗ trợ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Các-thiết-bị-được-hỗ-trợ)
 * [Sử dụng ứng dụng MeshCore](https://github.com/IoTThinks/EasySkyMesh/wiki/Sử-dụng-ứng-dụng-MeshCore)
+* Sử dụng Companion
 * Sử dụng Repeater
-* Sử dụng Companion 
 * Sử dụng cảm biến - Tháng 12/2025
 * Test kết nối giữa companion và repeater
 * Test kết nối giữa repeater và repeater
