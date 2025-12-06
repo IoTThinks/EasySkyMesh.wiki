@@ -12,9 +12,9 @@ Dành cho các thiết bị đã được cài đặt sẵn
 * [Các thiết bị được hỗ trợ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Các-thiết-bị-được-hỗ-trợ)
 * [Sử dụng ứng dụng MeshCore](https://github.com/IoTThinks/EasySkyMesh/wiki/Sử-dụng-ứng-dụng-MeshCore)
 * [Sử dụng Companion](https://github.com/IoTThinks/EasySkyMesh/wiki/Sử-dụng-Companion)
-* Sử dụng Repeater
+* [Sử dụng Repeater](https://github.com/IoTThinks/EasySkyMesh/wiki/Sử-dụng-Repeater)
 * Test kết nối giữa companion và repeater
-* Test kết nối giữa repeater và repeater
+* Test kết nối giữa nhiều repeater
 
 ### 3. Cài đặt firmware
 Dành cho các thiết bị chưa được cài đặt hoặc muốn cài đặt lại
