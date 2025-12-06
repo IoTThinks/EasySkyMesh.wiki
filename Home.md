@@ -7,6 +7,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * [Mạng lưới LoRa Mesh tại Việt Nam](https://github.com/IoTThinks/EasySkyMesh/wiki/Mạng-lưới-LoRa-Mesh-tại-Việt-Nam)
 
 ### 2. Hướng dẫn sử dụng nhanh
+Dành cho các thiết bị đã được cài đặt sẵn
 * [Các thiết bị được hỗ trợ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Các-thiết-bị-được-hỗ-trợ)
 * [Sử dụng ứng dụng MeshCore](https://github.com/IoTThinks/EasySkyMesh/wiki/Sử-dụng-ứng-dụng-MeshCore)
 * Sử dụng Companion
@@ -16,6 +17,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Test kết nối giữa repeater và repeater
 
 ### 3. Cấu hình
+Dành cho các thiết bị chưa được cài đặt hoặc muốn cài đặt lại
 * [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Tần-số-sử-dụng)
 * Cấu hình Companion 
 * [Cấu hình Repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Cấu-hình-Repeater)
