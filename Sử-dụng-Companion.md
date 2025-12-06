@@ -41,6 +41,37 @@ Companion là thiết bị kết nối với MeshCore app trên điện thoại 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/8021fef3-3cb9-4f72-97e1-c3f6d2a5782d" />
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/5dafd9db-e778-43d5-8e85-73d05f906b02" />
 
+## Nhắn tin trực tiếp tới 1 companion khác
+* Companion của mình phải nhận được advert của conpanion đến. Hoặc mình phải thêm Contact bằng cách thêm QR code của bạn đến.
+* Trong Contacts, tìm companion mong muốn. 
+* Nếu hiện "Delivered" là đã gửi / nhận thành công.
+* Path: Direct (Trực tiếp) hoặc Flood (Gửi mass) hoặc x hops (qua bao nhiêu repeater).
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/5909c275-f3d8-43f9-8870-046df2968c6b" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/a08140c5-0172-4471-bc31-cd83dd9fece0" />
+
+## Nhắn tin cho group
+* Trong Channels, Nhắn tin vào channel Public, mọi companion nếu trong tầm phủ sóng của hệ LoRa Mesh sẽ nhận được. Nên sử dụng chức năng này khi test.
+* Nhấn đè vào tin nhắn > Heard Repeats để xem đường truyền có bao nhiêu hops và qua repeater nào
+* <Unknown Repeater> là từ Room Server
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/473863fd-ec53-435c-ada3-c68e4e74c73b" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/9b5127bf-1c0b-484d-8bbd-718b833dffb5" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/df328d46-879f-4598-92ea-d68658ae878d" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/03fd406c-cb7a-4e74-952a-602fb210d9a3" />
+
+* Bạn có thể nhấn nút &vellip; > Add Channel để thêm channel riêng và riêng tư
+* Bạn có thể chia sẻ QR code để bạn khác vào channel
+* Dữ liệu chat trong channel riêng thì các bạn khác sẽ không vào và xem nội dung được.
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/f9ec736d-b67a-42a3-b224-82ec2fd90772" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/b81b08ae-9d71-4926-9549-abab0d2e10e2" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/4297105f-0981-48ec-9ae6-ca8d42d18fb3" />
+
+
+
+
+
+
+
+
 
 
 
