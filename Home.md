@@ -11,22 +11,21 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 * Thiết bị LoRa tự chế (DIY)
 * Sử dụng ứng dụng MeshCore
 * Sử dụng Repeater
-* Sử dụng Node
+* Sử dụng Companion 
 * Sử dụng cảm biến - Tháng 12/2025
-* Test kết nối giữa node và repeater
+* Test kết nối giữa companion và repeater
 * Test kết nối giữa repeater và repeater
 
 ### 3. Cấu hình
 * [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Tần-số-sử-dụng)
-* Cấu hình Node
+* Cấu hình Companion 
 * [Cấu hình Repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Cấu-hình-Repeater)
 * [Đánh dấu vị trí repeater lên bản đồ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đánh-dấu-vị-trí-repeater-lên-bản-đồ)
-* [Hướng dẫn sử dụng cho các node T-Deck](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md#4-t-deck-related)
+* [Hướng dẫn sử dụng cho các companion T-Deck](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md#4-t-deck-related)
 
 ### 4. Flash firmware
-* Flash firmware cho node
-* [Flash firmware cho repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-cho-repeater)
-* [Flash firmware riêng cho node và repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-riêng-cho-node-và-repeater)
+* [Flash firmware cho companion và repeater](https://github.com/IoTThinks/EasySkyMesh/wiki/Flash-firmware-cho-companion-và-repeater)
+* [Flash firmware riêng cho comanion và repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-riêng-cho-node-và-repeater)
 
 
 
