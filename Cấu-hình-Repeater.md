@@ -1,5 +1,5 @@
 Sau khi flash firmware cho repeater, chúng ta cần cấu hình repeater.
-* Hướng dẫn [Flash firmware cho repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-cho-repeater)
+* Hướng dẫn [Cài đặt firmware](https://github.com/IoTThinks/EasySkyMesh/wiki#3-cài-đặt-firmware)
 
 ## 1. Cấu hình Repeater
 * Nhấn Repeater Setup trang https://flasher.meshcore.co.uk/
