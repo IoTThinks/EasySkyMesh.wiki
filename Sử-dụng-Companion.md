@@ -36,6 +36,12 @@ Companion là thiết bị kết nối với MeshCore app trên điện thoại 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/7928d3e0-aa66-4a0a-acb5-6a7ae8e722f4" />
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/f6fbad3b-7104-4f79-921c-fd699b86f91b" />
 
+* Nhấn nút &vellip; để xem thêm các tính năng khác
+* Nhấn My Contact Code để gửi QR Code cho các bạn khác ở xa
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/8021fef3-3cb9-4f72-97e1-c3f6d2a5782d" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/5dafd9db-e778-43d5-8e85-73d05f906b02" />
+
+
 
 
 
