@@ -6,7 +6,26 @@ Companion là thiết bị kết nối với MeshCore app trên điện thoại 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/991672b8-c965-4572-a299-1f2ed0686ea5" />
 
 ## Kết nối Bluetooth lần đầu
+* Bật nguồn của companion hoặc cắm nguồn vào lỗ USB-C, nhớ số PIN trên màn hình Companion
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/4beafc41-14dd-4a96-b067-3b52194cc514" />
 
+* Bật ứng dụng Mesh Core trên điện thoại, nhấn Connect
+* Nhấn vào thiết bị mới tạo
+* Điền mã PIN vào, nếu quên thì nhấn nút RESET (nút ở dưới) để hiện lại PIN
+
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/ef5617bb-86ed-4080-8de7-b41ca6d85dd1" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/c169c98c-c848-4e5f-b119-14aa86070a2c" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/8f4ec636-d302-4e53-9a94-92b9440bba48" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/316f0e83-fb73-4596-b163-a1ba285788dc" />
+
+* Đổi tên mong muốn ở ô Name
+* **QUAN TRỌNG**: Nhấn Choose Preset để chọn tần số. Nhấn nút &check; ở góc trên phải để lưu.
+* **QUAN TRỌNG**: Kéo xuống dưới và chọn Vietnam. Nhấn nút &check; ở góc trên phải để lưu.
+* **QUAN TRỌNG**: Nhấn Reboot để cấu hình tần số có hiệu lực
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/e0d545d0-6c9d-4ce9-a280-653dedef307f" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/cc99ec70-d14c-40ac-a6b9-cd6b78f4ea69" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/007883f3-bbef-49c3-9568-af5b2437efcc" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/b2f7bff3-d37e-4fcb-8571-71aa07bc3020" />
 
 ## Sử dụng nhanh
 
