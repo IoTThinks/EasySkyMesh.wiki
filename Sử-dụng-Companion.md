@@ -18,15 +18,6 @@ Companion là thiết bị kết nối với MeshCore app trên điện thoại 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/8f4ec636-d302-4e53-9a94-92b9440bba48" />
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/316f0e83-fb73-4596-b163-a1ba285788dc" />
 
-* Đổi tên mong muốn ở ô Name
-* **QUAN TRỌNG**: Nhấn Choose Preset để chọn tần số. Nhấn nút &check; ở góc trên phải để lưu.
-* **QUAN TRỌNG**: Kéo xuống dưới và chọn Vietnam. Nhấn nút &check; ở góc trên phải để lưu.
-* **QUAN TRỌNG**: Nhấn Reboot để cấu hình tần số có hiệu lực
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/e0d545d0-6c9d-4ce9-a280-653dedef307f" />
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/cc99ec70-d14c-40ac-a6b9-cd6b78f4ea69" />
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/007883f3-bbef-49c3-9568-af5b2437efcc" />
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/b2f7bff3-d37e-4fcb-8571-71aa07bc3020" />
-
 ## Giới thiệu nhanh
 * Sau khi login, ban đầu danh sách Contacts chứa các Companion, Repeater và Room Server còn trống. Việc này là bình thường.
 * Nhấn nút Advert, chọn Advert > Flooded Routed, nhấn vài lần để phát tin cho các thiết bị mesh khác xung quanh biết.
