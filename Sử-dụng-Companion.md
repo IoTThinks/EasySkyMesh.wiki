@@ -2,6 +2,7 @@ Companion là thiết bị kết nối với MeshCore app trên điện thoại 
 - Nhắn tin từ điện thoại di động có Companion qua các điện thoại di động có companion khác trong mạng lưới LoRa Mesh
 - Quản lý các repeater và room server từ xa qua LoRa Mesh.
 - Bo có thể được flash sử dụng chế độ Companion hoặc repeater hoặc room server.
+- Các companion đặc biệt như T-Deck thì xem [ở đây](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md#4-t-deck-related)
 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/991672b8-c965-4572-a299-1f2ed0686ea5" />
 
