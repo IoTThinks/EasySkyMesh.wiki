@@ -65,16 +65,4 @@ Companion là thiết bị kết nối với MeshCore app trên điện thoại 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/b81b08ae-9d71-4926-9549-abab0d2e10e2" />
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/4297105f-0981-48ec-9ae6-ca8d42d18fb3" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+Enjoy.
