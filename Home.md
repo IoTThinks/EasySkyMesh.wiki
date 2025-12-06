@@ -19,7 +19,7 @@ Dành cho các thiết bị đã được cài đặt sẵn
 ### 3. Cấu hình
 Dành cho các thiết bị chưa được cài đặt hoặc muốn cài đặt lại
 * [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Tần-số-sử-dụng)
-* Cấu hình Companion
+* [Cấu hình Companion](https://github.com/IoTThinks/EasySkyMesh/wiki/Cấu-hình-Companion)
 * [Cấu hình Repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Cấu-hình-Repeater)
 * [Đánh dấu vị trí repeater lên bản đồ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đánh-dấu-vị-trí-repeater-lên-bản-đồ)
 * [Hướng dẫn sử dụng cho các companion T-Deck](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md#4-t-deck-related)
