@@ -17,7 +17,8 @@ Hướng dẫn này giúp flash firmware cho companion và repeater
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/2014af8c-60c0-42c0-bf3a-6b36fb22212b" />
 
 * Chọn Erase Device > Nhấn Flash
-* Không chọn Erase Device nếu bạn đang nâng cấp phiên bản cho repeater
+* Không chọn Erase Device nếu bạn đang nâng cấp phiên bản và muốn giữ lại cấu hình.
+* Chọn Erase Device nếu bạn muốn xóa sạch cấu hình cũ hoặc chuyển đổi vai trò companion và repeater.
 * Nếu bị báo lỗi không vào Boot mode được, thì nhấn đè nút Boot và nhấn nút Reset rồi thả nút Reset. Và thử lại.
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/a937a965-4420-4a17-a4c2-025f52182b2b" />
 
