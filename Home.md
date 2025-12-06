@@ -16,17 +16,20 @@ Dành cho các thiết bị đã được cài đặt sẵn
 * Test kết nối giữa companion và repeater
 * Test kết nối giữa repeater và repeater
 
-### 3. Cấu hình
+### 3. Cài đặt firmware
 Dành cho các thiết bị chưa được cài đặt hoặc muốn cài đặt lại
+* [Flash firmware cho companion và repeater](https://github.com/IoTThinks/EasySkyMesh/wiki/Flash-firmware-cho-companion-và-repeater)
+* [Flash firmware riêng cho comanion và repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-riêng-cho-node-và-repeater)
+
+### 4. Cấu hình thông số thiết bị
+Dành cho các thiết bị chưa được cấu hình hoặc muốn cấu hình lại
 * [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Tần-số-sử-dụng)
 * [Cấu hình Companion](https://github.com/IoTThinks/EasySkyMesh/wiki/Cấu-hình-Companion)
 * [Cấu hình Repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Cấu-hình-Repeater)
 * [Đánh dấu vị trí repeater lên bản đồ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đánh-dấu-vị-trí-repeater-lên-bản-đồ)
 * [Hướng dẫn sử dụng cho các companion T-Deck](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md#4-t-deck-related)
 
-### 4. Flash firmware
-* [Flash firmware cho companion và repeater](https://github.com/IoTThinks/EasySkyMesh/wiki/Flash-firmware-cho-companion-và-repeater)
-* [Flash firmware riêng cho comanion và repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-riêng-cho-node-và-repeater)
+
 
 
 
