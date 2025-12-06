@@ -10,7 +10,7 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 Dành cho các thiết bị đã được cài đặt sẵn
 * [Các thiết bị được hỗ trợ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Các-thiết-bị-được-hỗ-trợ)
 * [Sử dụng ứng dụng MeshCore](https://github.com/IoTThinks/EasySkyMesh/wiki/Sử-dụng-ứng-dụng-MeshCore)
-* Sử dụng Companion
+* [Sử dụng Companion](https://github.com/IoTThinks/EasySkyMesh/wiki/Sử-dụng-Companion)
 * Sử dụng Repeater
 * Sử dụng cảm biến - Tháng 12/2025
 * Test kết nối giữa companion và repeater
@@ -19,7 +19,7 @@ Dành cho các thiết bị đã được cài đặt sẵn
 ### 3. Cấu hình
 Dành cho các thiết bị chưa được cài đặt hoặc muốn cài đặt lại
 * [Tần số sử dụng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Tần-số-sử-dụng)
-* Cấu hình Companion 
+* Cấu hình Companion
 * [Cấu hình Repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Cấu-hình-Repeater)
 * [Đánh dấu vị trí repeater lên bản đồ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đánh-dấu-vị-trí-repeater-lên-bản-đồ)
 * [Hướng dẫn sử dụng cho các companion T-Deck](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md#4-t-deck-related)
