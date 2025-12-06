@@ -19,7 +19,7 @@ Dành cho các thiết bị đã được cài đặt sẵn
 
 ### 3. Cài đặt firmware
 Dành cho các thiết bị chưa được cài đặt hoặc muốn cài đặt lại
-* [Flash firmware cho companion và repeater](https://github.com/IoTThinks/EasySkyMesh/wiki/Flash-firmware-cho-companion-và-repeater)
+* [Flash firmware](https://github.com/IoTThinks/EasySkyMesh/wiki/Flash-firmware-tiêu-chuẩn)
 * [Flash firmware riêng](https://github.com/IoTThinks/EasySkyMesh/wiki/Flash-firmware-riêng)
 
 ### 4. Cấu hình thông số thiết bị
