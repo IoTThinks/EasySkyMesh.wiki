@@ -11,8 +11,7 @@ Thành lập và triển khai mạng LoRa Mesh cộng đồng tầm xa nhằm x�
 - LoRa Mesh mở rộng khả năng kết nối bằng mô hình mạng lưới (mesh), giúp thiết bị có thể truyền tiếp dữ liệu cho nhau, tăng độ phủ sóng và khả năng hoạt động trong điều kiện khó khăn (đồi núi, đô thị dày đặc, không có hạ tầng mạng).
 - Hỗ trợ giao thức mã hóa dữ liệu đầu-cuối (E2E encryption) để bảo đảm an toàn thông tin.
 
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/8b44264d-ab2f-409c-98c7-f58ed704d29b" />
-
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/d060c760-d11d-4b77-abda-c9868426613e" />
 
 ## 2. Ứng dụng thực tiễn
 - Nông nghiệp thông minh: Giám sát độ ẩm, nhiệt độ, lượng mưa, chất lượng đất và nước.
