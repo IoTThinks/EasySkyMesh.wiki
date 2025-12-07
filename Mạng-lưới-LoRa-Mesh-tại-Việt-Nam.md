@@ -33,7 +33,12 @@ Cảm ơn bạn.
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/9c716d22-51d8-43b2-9a41-f4693c4861f4" />
 
 ## Đà Nẵng
-Dự kiến tháng 12/2025: Nguyễn Phước Lan, Hòa Xuân, Đà Nẵng
+Dự kiến tháng 12/2025.
+Bạn có thể gắn repeater đầu tiên?
+
+## Bắc Ninh
+Dự kiến tháng 12/2025
+Bạn có thể gắn repeater đầu tiên?
 
 
 
