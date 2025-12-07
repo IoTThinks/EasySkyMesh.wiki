@@ -4,7 +4,7 @@ Repeater là thiết bị dùng để kết nối peer-to-peer với nhau tạo 
 - Các companion sẽ gửi tin qua mạng lưới repeater để để đến các companion ở xa.
 - Các cảm biến cũng sẽ gửi tin qua mạng lưới repeater
 
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/963c6b98-8405-4c48-8148-9fb44b430cef" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/91b44cc5-b21b-4981-8f87-913b2df2efdd" />
 
 ## Vị trí đặt repeater
 * Đặt nằm ngang hoặc treo đứng. Anten hướng lên trên. Mặt panel năng lượng mặt trời hướng lên đỉnh hoặc hướng nắng.
