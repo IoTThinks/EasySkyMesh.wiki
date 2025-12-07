@@ -17,6 +17,9 @@ Repeater là thiết bị dùng để kết nối peer-to-peer với nhau tạo 
 ## Remote Management
 Repeater được quản lý qua sóng LoRa tầm xa từ 1 companion
 * Dùng điện thoại bật MeshCore app và vào companion
+* Trong Contacts, chọn repeater. Có thể phải đợi 10 giây nếu dùng app miễn phí.
+* Login vào trang Remote Management.
+* Các thông tin trong repeater phải nhấn để hiển thị chứ không hiện thị tự động.
 
 
 
