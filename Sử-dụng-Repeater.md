@@ -11,6 +11,7 @@ Repeater là thiết bị dùng để kết nối peer-to-peer với nhau tạo 
 * Đặt ở vị trí cao nhất có thể. Vị trí thông thoáng. Thông thoáng 360 độ là tốt nhất. 
 * Cách mái tôn kim loại 1 mét.
 
+## Cổng giao tiếp
 Repeater sẽ có các cổng giao tiếp như sau:
 * Nút Boot: Khi nạp code thì thường KHÔNG cần dùng. Đôi khi cần thì nhấn đè BOOT và nhấn nhả RESET để vào chế độ nạp code.
 * Lỗ USB-C: Cấp nguồn, sạc pin hay nạp firmware
@@ -31,14 +32,12 @@ Repeater được quản lý qua sóng LoRa tầm xa từ 1 companion
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/be2ad0a3-7dda-4521-8d4c-b4eb5616b95b" />
 
 * Login vào trang Remote Management. Có thể phải đợi 10 giây nếu dùng app miễn phí.
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/dc195f4b-f265-4e4c-84ef-b6d42e8a2200" />
-
-* Các thông tin trong repeater phải nhấn để hiển thị chứ không hiện thị tự động.
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/528cf2ce-b893-4aae-ae25-bf8cd53fb68b" />
-
+* Các thông tin trong repeater phải nhấn  &orarr; để hiển thị chứ không hiện thị tự động.
 * Thông tin Cấu hình ở trang Settings
 * **QUAN TRỌNG**: Nhấn nút &orarr; để hiện thông tin
 * **QUAN TRỌNG**: Nhấn nút &check; để lưu.
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/dc195f4b-f265-4e4c-84ef-b6d42e8a2200" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/528cf2ce-b893-4aae-ae25-bf8cd53fb68b" />
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/a7f73ce2-8640-44cc-882d-9490453b9217" />
 
 * Các lệnh cao cấp hơn sẽ nằm ở CLI
