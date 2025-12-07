@@ -20,7 +20,9 @@ Dành cho các thiết bị đã được cài đặt sẵn
 Dành cho các thiết bị chưa được cài đặt hoặc muốn cài đặt lại
 * [Flash firmware tiêu chuẩn](https://github.com/IoTThinks/EasySkyMesh/wiki/Flash-firmware-tiêu-chuẩn)
 * [Flash firmware riêng](https://github.com/IoTThinks/EasySkyMesh/wiki/Flash-firmware-riêng)
-* [Firmware PowerSaving tiết kiệm pin](https://github.com/IoTThinks/EasySkyMesh/blob/main/firmware/README.md)
+
+Firmware xịn tiết kiệm pin dưới 9mA
+* [**Firmware POWERSAVING tiết kiệm pin**](https://github.com/IoTThinks/EasySkyMesh/blob/main/firmware/README.md)
 
 ### 4. Cấu hình thông số thiết bị
 Dành cho các thiết bị chưa được cấu hình hoặc muốn cấu hình lại
