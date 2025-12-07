@@ -11,8 +11,13 @@ Repeater là thiết bị dùng để kết nối peer-to-peer với nhau tạo 
 * Đặt ở vị trí cao nhất có thể. Vị trí thông thoáng. Thông thoáng 360 độ là tốt nhất. 
 * Cách mái tôn kim loại 1 mét.
 
+Repeater sẽ có các cổng giao tiếp như sau:
+* Nút Boot: Khi nạp code thì thường KHÔNG cần dùng. Đôi khi cần thì nhấn đè BOOT và nhấn nhả RESET để vào chế độ nạp code.
+* Lỗ USB-C: Cấp nguồn, sạc pin hay nạp firmware
+* Nút Reset: Để reset repeater
+
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/f0e912c8-a4da-442c-b3fd-452de0c5c337" /> 
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/3f8c0e97-4d40-41d8-bcb2-812ff6c61a2c" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/b3131e0a-5154-4392-929d-89a60e1ab7a4" />
 
 ## Remote Management
 Repeater được quản lý qua sóng LoRa tầm xa từ 1 companion
