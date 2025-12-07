@@ -14,4 +14,9 @@ Repeater là thiết bị dùng để kết nối peer-to-peer với nhau tạo 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/f0e912c8-a4da-442c-b3fd-452de0c5c337" /> 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/3f8c0e97-4d40-41d8-bcb2-812ff6c61a2c" />
 
+## Remote Management
+Repeater được quản lý qua sóng LoRa tầm xa từ 1 companion
+* Dùng điện thoại bật MeshCore app và vào companion
+
+
 
