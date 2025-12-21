@@ -1,3 +1,29 @@
-This is the instruction to add sensors to repeaters
+This is the instruction to add sensors to repeaters:
+- The list is based on the [PowerSaving MeshCore firmware](https://github.com/IoTThinks/EasySkyMesh?tab=readme-ov-file#1-powersaving-meshcore-firmware).
+- The list will be kept updating for new sensors.
 
-### Heltec v3 and Heltec v4
+| Board  | BME280 / BME680 |
+| ------------- | ------------- |
+| Heltec v3 / Heltec v4  | 3.3v => 3.3v,  GND => GND, **41** => SDA, **42** => SCL, 3.3v => SDO  |
+| RAK4631  | 3.3v => 3.3v,  GND => GND, SDA => SDA, SCL => SCL, 3.3v => SDO  |
+
+### BME280
+The BME280 is a compact environmental sensor by Bosch that measures temperature, humidity, and barometric pressure.
+* Heltec v3 and v4 does not officially expose GPIO17 and 18. Therefore, we decided to use GPIO 41 and 42 for I2C sensor.
+* The default I2C address for Adafruit BME280 is 0x77. You do not need to wire 3.3v to SDO
+* For other BME280 boards, you are strongly recommended to wire 3.3v to SDO to force to use address 0x77. Else, the I2C address may jump either 0x76 and 0x77.
+
+<img height="256" alt="image" src="https://github.com/user-attachments/assets/488d290b-212e-4331-ac1a-e92bc1a964e5" /> <img height="256" alt="image" src="https://github.com/user-attachments/assets/c2f4bbce-9958-4203-a9aa-0a34634bf1f7" />
+
+### BME680
+The BME680 is a compact environmental sensor by Bosch that measures temperature, humidity, barometric pressure, and air quality (gas/VOC).
+* Note: As of 20 Dec 2025, MeshCore app can not show the Gas telemetry properly.
+* Heltec v3 and v4 does not officially expose GPIO17 and 18. Therefore, we decided to use GPIO 41 and 42 for I2C sensor.
+* The default I2C address for Adafruit BME280 is 0x77. You do not need to wire 3.3v to SDO
+* For other BME680 boards, you are strongly recommended to wire 3.3v to SDO to force to use address 0x77. Else, the I2C address may jump either 0x76 and 0x77.
+
+<img height="256" alt="image" src="https://github.com/user-attachments/assets/84393dbe-8ac5-4824-9a39-0a390db8c115" /> <img height="256" alt="image" src="https://github.com/user-attachments/assets/01494234-047b-49ee-96a0-3877ed307bd9" />
+
+
+
+
