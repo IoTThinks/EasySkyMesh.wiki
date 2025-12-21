@@ -5,6 +5,8 @@ This is the instruction to add sensors to repeaters:
 | Board  | BME280 / BME680 |
 | ------------- | ------------- |
 | Heltec v3 / Heltec v4  | 3.3v => 3.3v,  GND => GND, **41** => SDA, **42** => SCL, 3.3v => SDO  |
+| Heltec T114 | - |
+| Heltec WSL v3 | - |
 | RAK4631  | 3.3v => 3.3v,  GND => GND, SDA => SDA, SCL => SCL, 3.3v => SDO  |
 
 ### BME280
