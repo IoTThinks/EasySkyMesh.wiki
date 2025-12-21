@@ -1,10 +1,11 @@
 This is the instruction to add sensors to repeaters:
 - The list is based on the official MeshCore firmware and the [PowerSaving MeshCore firmware](https://github.com/IoTThinks/EasySkyMesh?tab=readme-ov-file#1-powersaving-meshcore-firmware).
 - The list will be updated for new sensors.
+- PowerSaving firmware has powersaving feature (9mA power consumption) and additional features.
 
 | Board  | BME280 / BME680 | Notes |
 | ------------- | ------------- | ------------- |
-| Heltec v3 / Heltec v4 | 3.3v => 3.3v <br> GND => GND <br> **41** => SDA <br> **42** => SCL <br> 3.3v => SDO  | PowerSaving works with GPIO 41,42 <br> MeshCore works with GPIO17,18 |
+| Heltec v3 / v4 / WSLv3 | 3.3v => 3.3v <br> GND => GND <br> **41** => SDA <br> **42** => SCL <br> 3.3v => SDO  | PowerSaving works with GPIO 41,42 |
 | Heltec T114 | - | - |
 | Heltec WSL v3 | - | - |
 | RAK4631  | 3.3v => 3.3v <br> GND => GND <br> SDA (Shared with OLED) => SDA <br> SCL (Shared with OLED) => SCL <br> 3.3v => SDO  | Both firmwares work <br> PowerSaving has additional features |
