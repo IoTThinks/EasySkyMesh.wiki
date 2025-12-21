@@ -1,2 +1,3 @@
-Để nhận trợ giúp thêm, bạn có thể hỏi tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks) hoặc đăng kí [Hỗ Trợ cho LoRa Mesh](https://iotthinks.com/professional-services/#lora-mesh). <br/>
-Cảm ơn bạn đã tham gia LoRa Mesh tại Việt Nam.
+Need more help?
+* If you want to support us or get your bug fixed, [Sponsor Us](https://github.com/sponsors/IoTThinks).
+* If you want custom development for your projects, [Contact Us](https://iotthinks.com/contact-us/)
