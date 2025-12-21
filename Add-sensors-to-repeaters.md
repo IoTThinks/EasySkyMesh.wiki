@@ -1,13 +1,13 @@
 This is the instruction to add sensors to repeaters:
-- The list is based on the [PowerSaving MeshCore firmware](https://github.com/IoTThinks/EasySkyMesh?tab=readme-ov-file#1-powersaving-meshcore-firmware).
+- The list is based on the [PowerSaving MeshCore firmware](https://github.com/IoTThinks/EasySkyMesh?tab=readme-ov-file#1-powersaving-meshcore-firmware) and offcial MeshCore firmware.
 - The list will be kept updating for new sensors.
 
 | Board  | BME280 / BME680 |
 | ------------- | ------------- |
-| Heltec v3 / Heltec v4  | 3.3v => 3.3v,  GND => GND, **41** => SDA, **42** => SCL, 3.3v => SDO  |
+| Heltec v3 / Heltec v4 | 3.3v => 3.3v <br> GND => GND <br> **41 (Changed)** => SDA <br> **42 (Changed)** => SCL <br> 3.3v => SDO  |
 | Heltec T114 | - |
 | Heltec WSL v3 | - |
-| RAK4631  | 3.3v => 3.3v,  GND => GND, SDA => SDA, SCL => SCL, 3.3v => SDO  |
+| RAK4631  | 3.3v => 3.3v <br> GND => GND <br> SDA => SDA <br> SCL => SCL <br> 3.3v => SDO  |
 
 ### BME280
 The BME280 is a compact environmental sensor by Bosch that measures temperature, humidity, and barometric pressure.
