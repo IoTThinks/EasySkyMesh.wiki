@@ -7,7 +7,6 @@ This is the instruction to add sensors to repeaters:
 | ------------- | ------------- | ------------- |
 | Heltec v3 / v4 / WSL3 | 3.3v => 3.3v <br> GND => GND <br> **41** => SDA <br> **42** => SCL <br> 3.3v => SDO  | PowerSaving works with GPIO 41,42 |
 | Heltec T114 | - | - |
-| Heltec WSL v3 | - | - |
 | RAK4631  | 3.3v => 3.3v <br> GND => GND <br> SDA (Shared with OLED) => SDA <br> SCL (Shared with OLED) => SCL <br> 3.3v => SDO  | Both firmwares work <br> PowerSaving has additional features |
 
 ### BME280
