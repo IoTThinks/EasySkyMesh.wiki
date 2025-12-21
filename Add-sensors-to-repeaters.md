@@ -1,5 +1,5 @@
 This is the instruction to add sensors to repeaters:
-- The list is based on the [PowerSaving MeshCore firmware](https://github.com/IoTThinks/EasySkyMesh?tab=readme-ov-file#1-powersaving-meshcore-firmware) and offcial MeshCore firmware.
+- The list is based on the official MeshCore firmware and the [PowerSaving MeshCore firmware](https://github.com/IoTThinks/EasySkyMesh?tab=readme-ov-file#1-powersaving-meshcore-firmware).
 - The list will be updated for new sensors.
 
 | Board  | BME280 / BME680 |
