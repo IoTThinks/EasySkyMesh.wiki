@@ -1,1 +1,0 @@
-Add sensors for repeaters
