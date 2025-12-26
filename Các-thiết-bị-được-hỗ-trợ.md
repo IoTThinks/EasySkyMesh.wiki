@@ -32,7 +32,7 @@ Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 
 ### 2. Các thiết bị dùng ESP32-S3 và LoRa SX1262
 Các thiết bị này sẽ có hỗ trợ WiFi, BLE và LoRa.
-* PROE.vn (Hồ Chí Minh):  [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3)
+* PROE.vn (Hồ Chí Minh):  [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3). Giá: **620k/bộ**
 * Shopee Robocentury (Hà Nội): [LilyGo T3 S3 (SX126x)](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T3-S3-Epaper-SX1262-915mhz-i.882588972.28642775062)
 
 ### 3. Các thiết bị dùng ESP32-S3 và LoRa SX1262 có bàn phím
