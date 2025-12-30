@@ -32,9 +32,10 @@ Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 
 ### 2. Anten LoRa 923Mhz
 Anten đúng tần số là việc rất quan trọng để truyền tin đi xa. Các anten sau đã được test đúng tần số và có mức giá hợp lý.
-* HShop.vn: [Anten LoRa 923Mhz 3.5dBi](https://hshop.vn/ang-ten-lora-915mhz-3-5dbi-195mm-sma-j-tx915-jks-20-glue-rod-antenna-ziisor). Giá 54K/anten. Đủ xa 5km không vật cản.
+* (Tốt-bổ-rẻ) HShop.vn: [Anten LoRa 923Mhz 3.5dBi](https://hshop.vn/ang-ten-lora-915mhz-3-5dbi-195mm-sma-j-tx915-jks-20-glue-rod-antenna-ziisor). Đủ xa 5km không vật cản.
 * HShop.vn: [Anten Fiberglass 923Mhz 9dBi](https://hshop.vn/anten-lora-915mhz-9dbi-85cm-n-j-connector-tx915-blg-85-fiberglass-antenna-ziisor). Đủ xa 10km không vật cản.
-* Proe.vn: [Anten Dragino Fiberglass 923Mhz 3dbi NGOÀI TRỜI](https://www.proe.vn/blg-an-040-glass-fiber-outdoor-antenna). Giá: 850k/anten. Đủ xa 5km không vật cản. Trơ với nắng mưa.
+* Proe.vn: [Anten Dragino Fiberglass 923Mhz 3dbi NGOÀI TRỜI](https://www.proe.vn/blg-an-040-glass-fiber-outdoor-antenna). Đủ xa 5km không vật cản. Trơ với nắng mưa.
+* Shop.vn: [Anten LoRa 923Mhz dán](https://hshop.vn/anten-lora-915mhz-3-5dbi-70-20mm-ipex-tx915-jks-20-fpc-antenna-ziisor). Đủ xa 1km không vật cản. Phù hợp cho node đeo lên người. 
 
 ### 3. Các thiết bị dùng ESP32-S3 và LoRa SX1262
 Các thiết bị này sẽ có hỗ trợ WiFi, BLE và LoRa.
