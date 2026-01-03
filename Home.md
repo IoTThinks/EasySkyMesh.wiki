@@ -5,11 +5,11 @@ Nơi lưu trữ tài liệu cho LoRa Mesh Vietnam.
 ### 1. Thông tin chung
 * [Mạng LoRa Mesh và ứng dụng chat / cảm biến diện rộng](https://github.com/IoTThinks/EasySkyMesh/wiki/Mạng-LoRa-Mesh-và-ứng-dụng-chat---cảm-biến-diện-rộng)
 * [Mạng lưới LoRa Mesh tại Việt Nam](https://github.com/IoTThinks/EasySkyMesh/wiki/Mạng-lưới-LoRa-Mesh-tại-Việt-Nam)
-* [Tần số sử dụng tại Việt Nam](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Tần-số-sử-dụng)
+* [Tần số sử dụng tại Việt Nam](https://github.com/IoTThinks/EasySkyMesh/wiki/Tần-số-sử-dụng)
 
 ### 2. Hướng dẫn sử dụng
 Dành cho các thiết bị đã được cài đặt sẵn
-* [Các thiết bị được hỗ trợ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Các-thiết-bị-được-hỗ-trợ)
+* [Các thiết bị được hỗ trợ](https://github.com/IoTThinks/EasySkyMesh/wiki/Các-thiết-bị-được-hỗ-trợ)
 * [Sử dụng ứng dụng MeshCore](https://github.com/IoTThinks/EasySkyMesh/wiki/Sử-dụng-ứng-dụng-MeshCore)
 * [Sử dụng Companion](https://github.com/IoTThinks/EasySkyMesh/wiki/Sử-dụng-Companion)
 * [Sử dụng Repeater](https://github.com/IoTThinks/EasySkyMesh/wiki/Sử-dụng-Repeater)
@@ -27,8 +27,8 @@ Firmware xịn tiết kiệm pin dưới 9mA
 ### 4. Cấu hình thông số thiết bị
 Dành cho các thiết bị chưa được cấu hình hoặc muốn cấu hình lại
 * [Cấu hình Companion](https://github.com/IoTThinks/EasySkyMesh/wiki/Cấu-hình-Companion)
-* [Cấu hình Repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Cấu-hình-Repeater)
-* [Đánh dấu vị trí repeater lên bản đồ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đánh-dấu-vị-trí-repeater-lên-bản-đồ)
+* [Cấu hình Repeater](https://github.com/IoTThinks/EasySkyMesh/wiki/Cấu-hình-Repeater)
+* [Đánh dấu vị trí repeater lên bản đồ](https://github.com/IoTThinks/EasySkyMesh/wiki/Đánh-dấu-vị-trí-repeater-lên-bản-đồ)
 * [Hướng dẫn sử dụng cho các companion T-Deck](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md#4-t-deck-related)
 
 ### 5. Cảm biến tầm xa diện rộng qua LoRa Mesh
