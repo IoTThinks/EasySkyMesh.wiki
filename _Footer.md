@@ -1,3 +1,2 @@
-You want custom firmware and sensor solutions for LoRa mesh networks based on Meshcore?
-* For personal projects: [Get support](https://github.com/sponsors/IoTThinks) to make your projects come true.
+* For supporting us: [Buy us a coffee](https://github.com/sponsors/IoTThinks).
 * For company projects: [Contact us](https://iotthinks.com/contact-us/) for solutions and quotation.
