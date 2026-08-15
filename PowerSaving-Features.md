@@ -1,15 +1,26 @@
 # All PowerSaving features
 - Based on MeshCore mainline (not dev line) for Production-grade stability
 - Added PowerSaving features for repeaters, BLE / USB companions and room servers
+- Repeaters / room servers can survive long winters even in Iceland and Denmark
+- Companions can last 3 days (for ESP32) or even 1 week (for NRF52) for offroad trips
 
-### 1. PowerSaving for repeaters / room servers
+## 1. PowerSaving
+### 1.1 Repeaters and Room servers
 
-### 2. PowerSaving for BLE / USB companions
+### 1.2 BLE Companions
 
-### 3. GPS PowerSaving
+### 1.3 USB Companions
 
-### 4. RX PowerSaving
+## 3. GPS PowerSaving
 
+## 4. RX PowerSaving
 
+## 5. Sensor PowerSaving
+Coming soon...
+- Sensors will stay in deepsleep at uA for years
+- Wake up to send sensor messages
+- Send alerts on incidents
+- Respect strict duty cycle
+- ...
 
 
