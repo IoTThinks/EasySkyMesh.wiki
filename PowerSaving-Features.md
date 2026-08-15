@@ -20,7 +20,7 @@ Coming soon...
 - Sensors will stay in deepsleep at uA for years
 - Wake up to send sensor messages
 - Send alerts on incidents
-- Respect strict duty cycle
+- Respect strict duty cycle for fair usage
 - ...
 
 
