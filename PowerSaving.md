@@ -1,4 +1,4 @@
-# For long off-grid trips and long winters
+# For long trips and long winters
 - Based on MeshCore mainline (not dev line) for **production-grade** stability
 - Added PowerSaving features for repeaters, BLE / USB companions and room servers
 - Repeaters / room servers can survive **long winters** even in Iceland and Denmark
