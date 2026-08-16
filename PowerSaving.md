@@ -14,5 +14,5 @@
 | Xiao Wio S3 | 53.3mA => 19.1mA | PowerSaving 17.1 |
 | Xiao S3 and sx1262 | 53.3mA => 19.1mA | PowerSaving 17.1 |
 
-## 3. Sensors
+## 4. Sensors
 At uA, coming soon...
