@@ -4,17 +4,15 @@
 - Repeaters / room servers can survive **long winters** even in Iceland and Denmark
 - Companions can last 3 days (for ESP32) or even 1 week (for NRF52) for **long off-grid trips**
 
-## 1. Base PowerSaving
-### 1.1 Repeaters and Room servers
+## 1. Repeaters and Room servers
 
-### 1.2 BLE Companions
+## 2. BLE Companions
 
-### 1.3 USB Companions
+## 3. USB Companions
 | Board | PowerSaving | Effective version|
 |------|---------|--------|
 | Xiao Wio S3 | 53.3mA => 19.1mA | PowerSaving 17.1 |
 | Xiao S3 and sx1262 | 53.3mA => 19.1mA | PowerSaving 17.1 |
 
-## 2. GPS PowerSaving
-
-## 3. RX PowerSaving
+## 3. Sensors
+At uA, coming soon...
