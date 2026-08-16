@@ -9,10 +9,10 @@
 ## 2. BLE Companions
 
 ## 3. USB Companions
-| Board | PowerSaving | Effective version|
+| Board | Power Reduction | Effective version|
 |------|---------|--------|
-| Xiao Wio S3 | 53.3mA => 19.1mA | PowerSaving 17.1 |
-| Xiao S3 and sx1262 | 53.3mA => 19.1mA | PowerSaving 17.1 |
+| Xiao Wio S3 | 65.4% (57.5mA → 19.9mA) | PowerSaving 17.1 |
+| Xiao S3 and sx1262 | 64.2% (53.3mA → 19.1mA) | PowerSaving 17.1 |
 
 ## 4. Sensors
 At uA, coming soon...
