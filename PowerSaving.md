@@ -18,13 +18,3 @@
 ## 2. GPS PowerSaving
 
 ## 3. RX PowerSaving
-
-## 4. Sensor PowerSaving
-Coming soon...
-- Sensors will stay in deepsleep at uA for years
-- Wake up to send sensor messages
-- Send alerts on incidents
-- Respect strict duty cycle for fair usage
-- ...
-
-
