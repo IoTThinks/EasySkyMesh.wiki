@@ -10,6 +10,9 @@
 ### 1.2 BLE Companions
 
 ### 1.3 USB Companions
+| Board | PowerSaving | Version |
+|------|---------|--------|
+| Xiao S3 and sx1262 | 53.3mA => 19.1mA | PowerSaving 17.1 |
 
 ## 2. GPS PowerSaving
 
