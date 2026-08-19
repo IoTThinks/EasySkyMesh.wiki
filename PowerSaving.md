@@ -11,7 +11,7 @@ We can keep MeshCore networks and devices to run continously when we need them m
 
 ### 1.1 Repeaters and Room servers
 CLIs:
-| Features | Usage | Default | More Information |
+| Features | Quick Usage | Default | More Information |
 |------|---------|--------|--------|
 | PowerSaving | **powersaving on**, ``powersaving off`` and ``powersaving`` | ``off`` | [here](#21-powersaving) |
 | GPS PowerSaving | ``powersaving on`` first. Then **gps on**  and ``gps``| ``off`` | [here](#22-gps-powersaving) |
