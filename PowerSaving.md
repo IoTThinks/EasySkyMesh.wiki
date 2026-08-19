@@ -1,4 +1,4 @@
-# For long trips and long winters
+# PowerSaving ror long trips and long winters
 - Based on MeshCore mainline (not dev line) for **production-grade** stability
 - Added PowerSaving features for repeaters, BLE / USB companions and room servers
 - Repeaters / room servers can survive **long winters** even in Iceland and Denmark
@@ -22,6 +22,10 @@ Enabled by default:
 | Heltec v4.2 (CDC) | 120mA => 35.6mA | PowerSaving 17.1 |
 
 ## 3. USB Companions
+Enabled by default:
+* PowerSaving 17.1: PowerSaving and RX PowerSaving
+* Measured at USB cable
+
 | Board | Power Reduction (Avg) | Version|
 |------|---------|--------|
 | Xiao Wio S3 | 57.5mA => 19.9mA | PowerSaving 17.1 |
