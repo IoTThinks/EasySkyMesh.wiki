@@ -17,8 +17,8 @@ CLIs:
 | GPS PowerSaving | **powersaving on** first. Then **gps on**  and ``gps``| ``off`` | [here](#22-gps-powersaving) |
 | RX PowerSaving | **set radio.rxps balanced** and ``get radio.rxps`` | ``off`` | [here](#23-rx-powersaving) |
 | Reboot interval | `get reboot.interval`, `set reboot.interval <hours>`. `hours`: 0-255. 0 is disabled | `0` (disabled) | |
-| Sensor |
-| Outpath |
+| Sensor configuration | ``sensor`` | | |
+| Return path for repeater| | | [PR2586](https://github.com/meshcore-dev/MeshCore/pull/2586) |
 
 Other features:
 
