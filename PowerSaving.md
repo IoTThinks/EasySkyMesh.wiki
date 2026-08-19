@@ -1,18 +1,19 @@
-# PowerSaving for long trips and long winters
-- Based on MeshCore mainline (not dev line) for **production-grade** stability
-- Added PowerSaving features for repeaters, BLE / USB companions and room servers
-- Repeaters / room servers can survive **long winters** even in Iceland and Denmark
+# PowerSaving for long off-grid trips and long winters
+We can keep MeshCore networks and devices to run continously when we need them most:
+- Repeaters / room servers can last 1+ week on 3000mAh battery. It has survived **long winters** in EU / US and even in Iceland and Denmark
 - Companions can last 3 days (for ESP32) or even 1 week (for NRF52) for **long off-grid trips**
+- Based on MeshCore mainline  for **production-grade** stability
 
 ## 1. Features:
-- PowerSaving: The MCU (ESP32 / NRF52) enters light sleep to save power. The LoRa chip (SX1262 / LR1110) is always in listening mode. The LoRa chip will wakeup MCU to process packets without packet loss.
-- GPS PowerSaving: In repeaters / room servers, GPS will be on once at start at most 10 minutes, off and wakeup again once a day. In BLE and companions, GPS will be on at most 10 minutes, off and wakeup again after 5 minutes.
-- RX PowerSaving: The LoRa RX for listening will enter sleep mode to save power. The LoRa chip will be waken up by LoRa preamble signals and process incomming packets without packet loss.
+- PowerSaving (PS): The MCU (ESP32 / NRF52) enters light sleep to save power. The LoRa chip (SX1262 / LR1110) is always in listening mode. The LoRa chip will wakeup MCU to process packets without packet loss. **Down to 6mA** without GPS. 
+- GPS PowerSaving (GPS PS): In repeaters / room servers, GPS will be on once at start at most 10 minutes, off and wakeup again once a day. In BLE and companions, GPS will be on at most 10 minutes, off and wakeup again after 5 minutes. **Removed 20mA** for repeaters with GPS and **reduced 75%** power for companions with GPS.
+- RX PowerSaving (RXPS): The LoRa RX for listening will enter sleep mode to save power. The LoRa chip will be waken up by LoRa preamble signals and process incomming packets without packet loss. Reduced the last 6mA **down to 1mA**
 
 ### 1.1 Repeaters and Room servers
 PowerSaving CLIs: 
 * PowerSaving: **powersaving**, **powersaving on** and powersaving off. UART serial will be cut off in powersaving on.
-* GPS PowerSaving: set radio.rxps balanced and get radio.rxps. More commands are available [here](#21-rx-powersaving).
+* GPS PowerSaving: Make sure **powersaving on** then **gps on**. You can use **gps** to monitor the next GPS wakeup.
+* RX PowerSaving: **set radio.rxps balanced** and **get radio.rxps**. More commands are available [here](#23-rx-powersaving).
 
 Other features:
 * Auto Reboot
@@ -45,7 +46,11 @@ In plan:
 | Xiao C3 and Wio sx1262 for Xiao (CDC) | 26.8mA => 14.2mA | PowerSaving 17.1 |
 
 ## 2. Detailed Information
-### 2.1 RX PowerSaving
+### 2.1 PowerSaving
+
+### 2.2 GPS PowerSaving
+
+### 2.3 RX PowerSaving
 RX PowerSaving uses RX duty cycle to reduce power during LoRa listening from 6mA down to mA:
 - RX duty cycle in LoRa SX1262/LR1110 means the radio periodically wakes into RX for a short window, listens for a LoRa preamble, then sleeps instead of continuously listening.
 - If the radio detects a preamble during the RX window, it can recognize that a LoRa packet is arriving and stay awake to receive the rest of the packet. The received packet can then generate a DIO1 interrupt to wake the MCU.
