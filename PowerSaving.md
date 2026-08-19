@@ -27,7 +27,6 @@ Other features:
 * All PowerSaving features are enabled by **default**. RX PowerSaving is set as "balanced".
 * Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
 
-BLE companions
 | Board | Power Reduction (Avg) | Test Version|
 |------|---------|--------|
 | Heltec v3 (BLE) | 112mA => 23mA | PowerSaving 17.1 |
