@@ -15,6 +15,12 @@ PowerSaving CLIs:
 * GPS PowerSaving: Make sure **powersaving on** then **gps on**. You can use **gps** to monitor the next GPS wakeup.
 * RX PowerSaving: **set radio.rxps balanced** and **get radio.rxps**. More commands are available [here](#23-rx-powersaving).
 
+| Features| Usage | Parameters | Default | More Information
+|------|---------|--------|--------|--------|
+| PowerSaving | **powersaving on**, ``powersaving off`` and ``powersaving``| | ``off`` | [here](#21-rx-powersaving) |
+| GPS PowerSaving | 
+| RX PowerSaving | 
+
 Other features:
 * Auto Reboot
 * Sensor
