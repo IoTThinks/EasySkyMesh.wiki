@@ -5,7 +5,7 @@
 - Companions can last 3 days (for ESP32) or even 1 week (for NRF52) for **long off-grid trips**
 
 ## 1. Features:
-- PowerSaving: The MCU (ESP32/NRF52) enters light sleep to save power. The LoRa chip (sx1262/LR1110) is always in listening mode. The LoRa chip will wakeup MCU to process packets without packet loss.
+- PowerSaving: The MCU (ESP32 / NRF52) enters light sleep to save power. The LoRa chip (SX1262 / LR1110) is always in listening mode. The LoRa chip will wakeup MCU to process packets without packet loss.
 - GPS PowerSaving: In repeaters / room servers, GPS will be on once at start at most 10 minutes, off and wakeup again once a day. In BLE and companions, GPS will be on at most 10 minutes, off and wakeup again after 5 minutes.
 - RX PowerSaving: The LoRa RX for listening will enter sleep mode to save power. The LoRa chip will be waken up by LoRa preamble signals and process incomming packets without packet loss.
 
@@ -22,8 +22,7 @@ In plan:
 * [ESP32] Support Serial console during powersaving on.
 
 ### 1.2 BLE Companions
-Enabled by default:
-* PowerSaving 17.1: PowerSaving and RX PowerSaving
+* Enabled by default: PowerSaving and RX PowerSaving
 * Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
 
 | Board | Power Reduction (Avg) | Version|
@@ -32,8 +31,7 @@ Enabled by default:
 | Heltec v4.2 (CDC) | 120mA => 35.6mA | PowerSaving 17.1 |
 
 ### 1.3 USB Companions
-Enabled by default:
-* PowerSaving 17.1: PowerSaving and RX PowerSaving
+* Enabled by default:PowerSaving and RX PowerSaving
 * Measured at USB cable
 * Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
 
