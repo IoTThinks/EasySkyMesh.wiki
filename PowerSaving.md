@@ -21,28 +21,26 @@ CLIs:
 | Return path for repeater| | | [PR2586](https://github.com/meshcore-dev/MeshCore/pull/2586) |
 
 Other features:
-* Time is kept accross reboot.
+* Time is kept accross reboot. This is to keep the adverts running.
 
 ### 1.2 BLE / BLE Companions
 * All PowerSaving features are enabled by **default**. RX PowerSaving is set as "balanced".
 * Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
 
 BLE companions
-| Board | Power Reduction (Avg) | Version|
+| Board | Power Reduction (Avg) | Test Version|
 |------|---------|--------|
-| Heltec v3 | 112mA => 23mA | PowerSaving 17.1 |
-| Heltec v4.2 (CDC) | 120mA => 35.6mA | PowerSaving 17.1 |
-
-USB companions
-| Board | Power Reduction (Avg) | Version|
-|------|---------|--------|
-| Heltec v4.2 (CDC) | 97.2mA => 34.5A | PowerSaving 17.1 |
-| Xiao Wio S3 (CDC) | 57.5mA => 19.9mA | PowerSaving 17.1 |
-| Xiao S3 and Wio sx1262 for Xiao (CDC) | 53.3mA => 19.1mA | PowerSaving 17.1 |
-| Xiao C3 and Wio sx1262 for Xiao (CDC) | 26.8mA => 14.2mA | PowerSaving 17.1 |
+| Heltec v3 (BLE) | 112mA => 23mA | PowerSaving 17.1 |
+| Heltec v4.2 (BLE) | 120mA => 35.6mA | PowerSaving 17.1 |
+| Heltec v4.2 (USB) | 97.2mA => 34.5A | PowerSaving 17.1 |
+| Xiao Wio S3 (USB) | 57.5mA => 19.9mA | PowerSaving 17.1 |
+| Xiao S3 and Wio sx1262 for Xiao (USB) | 53.3mA => 19.1mA | PowerSaving 17.1 |
+| Xiao C3 and Wio sx1262 for Xiao (USB) | 26.8mA => 14.2mA | PowerSaving 17.1 |
 
 Other features
 * The uptime in m (minutes), h m (hours minutes) and d h (days hours) is shown on the left of the battery icon in the OLED.
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/c47cd334-7399-4fe3-ba9e-8efedd5154e7" />
+
 
 ## 2. Detailed Information
 ### 2.1 PowerSaving
