@@ -6,6 +6,11 @@
 
 ## 1. Repeaters and Room servers
 
+
+In plan:
+* [ESP32] Support button press during powersaving on to turn on screen and to off devices
+* [ESP32] Support Serial console during powersaving on.
+
 ## 2. BLE Companions
 Enabled by default:
 * PowerSaving 17.1: PowerSaving and RX PowerSaving
