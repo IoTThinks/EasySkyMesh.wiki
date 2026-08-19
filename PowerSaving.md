@@ -10,13 +10,13 @@
 Enabled by default:
 * PowerSaving 17.1: PowerSaving and RX PowerSaving
 
-| Board | Power Reduction (Avg) | Effective version|
+| Board | Power Reduction (Avg) | Version|
 |------|---------|--------|
-| Heltec v3 | 23mA | PowerSaving 17.1 |
+| Heltec v3 | 112mA => 23mA | PowerSaving 17.1 |
 | Heltec v4.2 | 120mA => 35.6mA | PowerSaving 17.1 |
 
 ## 3. USB Companions
-| Board | Power Reduction (Avg) | Effective version|
+| Board | Power Reduction (Avg) | Version|
 |------|---------|--------|
 | Xiao C3 and Wio sx1262 for Xiao | 26.8mA => 14.4mA | PowerSaving 17.1 |
 | Xiao Wio S3 | 57.5mA => 19.9mA | PowerSaving 17.1 |
