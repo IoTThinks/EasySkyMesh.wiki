@@ -20,6 +20,10 @@ Other features:
 * Sensor
 * Auto path
 
+| Features| Usage | Parameters | Default |
+|------|---------|--------|--------|
+| View or set reboot interval | `get reboot.interval`, `set reboot.interval <hours>` | `hours`: 0-255. 0 is disabled | **Default:** `0` (disabled) |
+
 In plan:
 * [ESP32] Support button press during powersaving on to turn on screen and to off devices
 * [ESP32] Support Serial console during powersaving on.
