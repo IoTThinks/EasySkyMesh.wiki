@@ -24,7 +24,7 @@ In plan:
 * [ESP32] Support Serial console during powersaving on.
 
 ### 1.2 BLE Companions
-* All PowerSaving features are enabled by **default**
+* All PowerSaving features are enabled by **default**. RX PowerSaving is set as "balanced".
 * Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
 
 | Board | Power Reduction (Avg) | Version|
@@ -33,7 +33,7 @@ In plan:
 | Heltec v4.2 (CDC) | 120mA => 35.6mA | PowerSaving 17.1 |
 
 ### 1.3 USB Companions
-* All PowerSaving features are enabled by **default**
+* All PowerSaving features are enabled by **default**. RX PowerSaving is set as "balanced".
 * Measured at USB cable
 * Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
 
@@ -56,10 +56,10 @@ RX PowerSaving uses RX duty cycle to reduce power during LoRa listening from 6mA
 - `set radio.rxps off`
 - `set radio.rxps on`
 - `set radio.rxps conservative`
-- `set radio.rxps balanced`
+- `set radio.rxps balanced`: **Recommended / safe** for most cases
 - `set radio.rxps <level>`
 - `set radio.rxps level <level>`
-- `set radio.rxps level <level> preamble <symbols>`
+- `set radio.rxps level <level> preamble <symbols>`: The sweet spot during testing is **set radio.rxps level 8 preamble 16**. The best power saving is `set radio.rxps level 10 preamble 32`. If you set preamble 32, the repeaters will only hear packets from MeshCore 1.16+ or PowerSaving 16+.
 - `set radio.rxps <rx_us> <sleep_us>`
 
 **Parameters:**
@@ -68,7 +68,8 @@ RX PowerSaving uses RX duty cycle to reduce power during LoRa listening from 6mA
 - `rx_us`: receive-window duration in microseconds, `1000-30000000`.
 - `sleep_us`: radio sleep duration in microseconds, `1000-30000000`.
 
-**Repeater default:** `off`
+**Repeater / Room server default:** `off`
+**BLE / USB companionst:** Balanced profile (Level 5, preamble 16)
 
 **Profiles:**
 - `on` and `conservative`: level 1 with a 16-symbol preamble.
