@@ -22,7 +22,7 @@ In plan:
 * [ESP32] Support Serial console during powersaving on.
 
 ### 1.2 BLE Companions
-* Enabled by default: PowerSaving and RX PowerSaving
+* All PowerSaving features are enabled by **default**
 * Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
 
 | Board | Power Reduction (Avg) | Version|
@@ -31,7 +31,7 @@ In plan:
 | Heltec v4.2 (CDC) | 120mA => 35.6mA | PowerSaving 17.1 |
 
 ### 1.3 USB Companions
-* Enabled by default:PowerSaving and RX PowerSaving
+* All PowerSaving features are enabled by **default**
 * Measured at USB cable
 * Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
 
@@ -42,6 +42,6 @@ In plan:
 | Xiao S3 and Wio sx1262 for Xiao (CDC) | 53.3mA => 19.1mA | PowerSaving 17.1 |
 | Xiao C3 and Wio sx1262 for Xiao (CDC) | 26.8mA => 14.2mA | PowerSaving 17.1 |
 
-## 2. More Information
+## 2. Detailed Information
 ...
  
