@@ -10,25 +10,17 @@ We can keep MeshCore networks and devices to run continously when we need them m
 - RX PowerSaving (RXPS): The LoRa RX for listening will enter sleep mode to save power. The LoRa chip will be waken up by LoRa preamble signals and process incomming packets without packet loss. Reduced the last 6mA **down to 1mA**
 
 ### 1.1 Repeaters and Room servers
-PowerSaving CLIs: 
-* PowerSaving: **powersaving**, **powersaving on** and powersaving off. UART serial will be cut off in powersaving on.
-* GPS PowerSaving: Make sure **powersaving on** then **gps on**. You can use **gps** to monitor the next GPS wakeup.
-* RX PowerSaving: **set radio.rxps balanced** and **get radio.rxps**. More commands are available [here](#23-rx-powersaving).
-
-| Features| Usage | Default | More Information
-|------|---------|--------|--------|--------|
-| PowerSaving | **powersaving on**, ``powersaving off`` and ``powersaving``| ``off`` | [here](#21-rx-powersaving) |
-| GPS PowerSaving | 
-| RX PowerSaving | 
+CLIs:
+| Features | Usage | Default | More Information |
+|------|---------|--------|--------|
+| PowerSaving | **powersaving on**, ``powersaving off`` and ``powersaving`` | ``off`` | [here](#21-powersaving) |
+| GPS PowerSaving | **powersaving on** first. Then **gps on**  and ``gps``| ``off`` | [here](#22-gps-powersaving) |
+| RX PowerSaving | **set radio.rxps balanced** and ``get radio.rxps`` | ``off`` | [here](#23-rx-powersaving) |
+| Reboot interval | `get reboot.interval`, `set reboot.interval <hours>`. `hours`: 0-255. 0 is disabled | `0` (disabled) | |
+| Sensor |
+| Outpath |
 
 Other features:
-* Auto Reboot
-* Sensor
-* Auto path
-
-| Features| Usage | Parameters | Default |
-|------|---------|--------|--------|
-| View or set reboot interval | `get reboot.interval`, `set reboot.interval <hours>` | `hours`: 0-255. 0 is disabled | **Default:** `0` (disabled) |
 
 In plan:
 * [ESP32] Support button press during powersaving on to turn on screen and to off devices
@@ -42,6 +34,9 @@ In plan:
 |------|---------|--------|
 | Heltec v3 | 112mA => 23mA | PowerSaving 17.1 |
 | Heltec v4.2 (CDC) | 120mA => 35.6mA | PowerSaving 17.1 |
+
+Other features
+* uptime
 
 ### 1.3 USB Companions
 * All PowerSaving features are enabled by **default**. RX PowerSaving is set as "balanced".
