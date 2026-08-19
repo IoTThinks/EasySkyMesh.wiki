@@ -6,9 +6,9 @@ We can keep MeshCore networks and devices to run continously when we need them m
 - Source code: [here](https://github.com/IoTThinks/MeshCore)
 
 ## 1. Features:
-- PowerSaving (PS): The MCU (ESP32 / NRF52) enters light sleep to save power. The LoRa chip (SX1262 / LR1110) is always in listening mode. The LoRa chip will wakeup MCU to process packets without packet loss. **Down to 6mA** without GPS. 
-- GPS PowerSaving (GPS PS): In repeaters / room servers, GPS will be on once at start at most 10 minutes, off and wakeup again once a day. In BLE and companions, GPS will be on at most 10 minutes, off and wakeup again after 5 minutes. **Removed 20mA** for repeaters with GPS and **reduced 75%** power for companions with GPS.
-- RX PowerSaving (RXPS): The LoRa RX for listening will enter sleep mode to save power. The LoRa chip will be waken up by LoRa preamble signals and process incomming packets without packet loss. Reduced the last 6mA **down to 1mA**
+- **PowerSaving** (PS): The MCU (ESP32 / NRF52) enters light sleep to save power. The LoRa chip (SX1262 / LR1110) is always in listening mode. The LoRa chip will wakeup MCU to process packets without packet loss. **Down to 6mA** without GPS. 
+- **GPS PowerSaving** (GPS PS): In repeaters / room servers, GPS will be on once at start at most 10 minutes, off and wakeup again once a day. In BLE and companions, GPS will be on at most 10 minutes, off and wakeup again after 5 minutes. **Removed 20mA** for repeaters with GPS and **reduced 75%** power for companions with GPS.
+- **RX PowerSaving** (RXPS): The LoRa RX for listening will enter sleep mode to save power. The LoRa chip will be waken up by LoRa preamble signals and process incomming packets without packet loss. Reduced the last 6mA **down to 1mA**
 
 ### 1.1 Repeaters and Room servers
 CLIs:
