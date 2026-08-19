@@ -25,12 +25,13 @@ Enabled by default:
 Enabled by default:
 * PowerSaving 17.1: PowerSaving and RX PowerSaving
 * Measured at USB cable
+* Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
 
 | Board | Power Reduction (Avg) | Version|
 |------|---------|--------|
 | Xiao Wio S3 (CDC) | 57.5mA => 19.9mA | PowerSaving 17.1 |
-| Xiao S3 and Wio sx1262 for Xiao | 53.3mA => 19.1mA | PowerSaving 17.1 |
-| Xiao C3 and Wio sx1262 for Xiao | 26.8mA => 14.4mA | PowerSaving 17.1 |
+| Xiao S3 and Wio sx1262 for Xiao (CDC) | 53.3mA => 19.1mA | PowerSaving 17.1 |
+| Xiao C3 and Wio sx1262 for Xiao (CDC) | 26.8mA => 14.2mA | PowerSaving 17.1 |
 
 ## 4. Sensors
 At uA, coming soon...
