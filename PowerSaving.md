@@ -48,7 +48,7 @@ Other features
 * [ESP32] Button pressing has not been supported in repeater / room server after powersaving on yet.
 
 ### 2.2 GPS PowerSaving
-* GPS can not be power off in RAK3401 as RAK3401 shares the 3v3S power between LoRa 1W modules and GPS modules.
+* [RAK3401] GPS can not be power off in RAK3401 as the 3v3S power is shared between LoRa 1W modules and GPS modules.
 
 ### 2.3 RX PowerSaving
 RX PowerSaving uses RX duty cycle to reduce power during LoRa listening from 6mA down to mA:
