@@ -13,7 +13,7 @@ Enabled by default:
 | Board | Power Reduction (Avg) | Version|
 |------|---------|--------|
 | Heltec v3 | 112mA => 23mA | PowerSaving 17.1 |
-| Heltec v4.2 | 120mA => 35.6mA | PowerSaving 17.1 |
+| Heltec v4.2 (CDC) | 120mA => 35.6mA | PowerSaving 17.1 |
 
 ## 3. USB Companions
 | Board | Power Reduction (Avg) | Version|
