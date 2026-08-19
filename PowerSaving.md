@@ -18,9 +18,9 @@ Enabled by default:
 ## 3. USB Companions
 | Board | Power Reduction (Avg) | Version|
 |------|---------|--------|
-| Xiao C3 and Wio sx1262 for Xiao | 26.8mA => 14.4mA | PowerSaving 17.1 |
 | Xiao Wio S3 | 57.5mA => 19.9mA | PowerSaving 17.1 |
 | Xiao S3 and Wio sx1262 for Xiao | 53.3mA => 19.1mA | PowerSaving 17.1 |
+| Xiao C3 and Wio sx1262 for Xiao | 26.8mA => 14.4mA | PowerSaving 17.1 |
 
 ## 4. Sensors
 At uA, coming soon...
