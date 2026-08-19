@@ -9,7 +9,7 @@
 - GPS PowerSaving: In repeaters / room servers, GPS will be on once at start at most 10 minutes, off and wakeup again once a day. In BLE and companions, GPS will be on at most 10 minutes, off and wakeup again after 5 minutes.
 - RX PowerSaving: The LoRa RX for listening will enter sleep mode to save power. The LoRa chip will be waken up by LoRa preamble signals and process incomming packets without packet loss.
 
-### Repeaters and Room servers
+### 1.1 Repeaters and Room servers
 CLI: 
 * PowerSaving: **powersaving**, **powersaving on** and powersaving off. UART serial will be cut off in powersaving on.
 
@@ -21,7 +21,7 @@ In plan:
 * [ESP32] Support button press during powersaving on to turn on screen and to off devices
 * [ESP32] Support Serial console during powersaving on.
 
-### BLE Companions
+### 1.2 BLE Companions
 Enabled by default:
 * PowerSaving 17.1: PowerSaving and RX PowerSaving
 * Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
@@ -31,7 +31,7 @@ Enabled by default:
 | Heltec v3 | 112mA => 23mA | PowerSaving 17.1 |
 | Heltec v4.2 (CDC) | 120mA => 35.6mA | PowerSaving 17.1 |
 
-### USB Companions
+### 1.3 USB Companions
 Enabled by default:
 * PowerSaving 17.1: PowerSaving and RX PowerSaving
 * Measured at USB cable
