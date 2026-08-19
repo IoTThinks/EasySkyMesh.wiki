@@ -2,7 +2,8 @@
 We can keep MeshCore networks and devices to run continously when we need them most:
 - Repeaters / room servers can last 1+ week on 3000mAh battery. It has survived **long winters** in EU / US and even in Iceland and Denmark
 - Companions can last 3 days (for ESP32) or even 1 week (for NRF52) for **long off-grid trips**
-- Based on MeshCore mainline  for **production-grade** stability
+- Based on MeshCore mainline  for **production-grade** stability. Continuous contribution to MeshCore: [By IoTThinks](https://github.com/meshcore-dev/MeshCore/issues?q=(state%3Aopen%20OR%20state%3Amerged)%20is%3Apr%20author%3A%40IoTThinks).
+- Source code: [here](https://github.com/IoTThinks/MeshCore)
 
 ## 1. Features:
 - PowerSaving (PS): The MCU (ESP32 / NRF52) enters light sleep to save power. The LoRa chip (SX1262 / LR1110) is always in listening mode. The LoRa chip will wakeup MCU to process packets without packet loss. **Down to 6mA** without GPS. 
@@ -16,9 +17,9 @@ CLIs:
 | PowerSaving | **powersaving on**, ``powersaving off`` and ``powersaving`` | ``off`` | [here](#21-powersaving) |
 | GPS PowerSaving | ``powersaving on`` first. Then **gps on**  and ``gps``| ``off`` | [here](#22-gps-powersaving) |
 | RX PowerSaving | **set radio.rxps balanced** and ``get radio.rxps`` | ``off`` | [here](#23-rx-powersaving) |
-| Reboot interval | `get reboot.interval`, `set reboot.interval <hours>`.<br/>`hours`: 0-255. 0 is disabled | `0` (disabled) | |
-| Sensor configuration | ``sensor`` | | |
-| Return path for repeater| | | [PR2586](https://github.com/meshcore-dev/MeshCore/pull/2586) |
+| Reboot interval | `get reboot.interval`, `set reboot.interval <hours>`.<br/>`hours`: 0-255. 0 is disabled | `0` (disabled) | To recover from LoRa deafness |
+| Sensor configuration | ``sensor`` | | To know the sensor GPIOs |
+| Return path for repeater| ``get outpath``, ``set outpath <hop1_hex,hop2_hex,...>``, `set outpath direct`, ``set outpath clear`` and ``set outpath flood`` | | [PR2586](https://github.com/meshcore-dev/MeshCore/pull/2586) |
 
 Other features:
 * Time is kept accross reboot. This is to keep the adverts running.
