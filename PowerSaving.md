@@ -14,6 +14,7 @@ In plan:
 ## 2. BLE Companions
 Enabled by default:
 * PowerSaving 17.1: PowerSaving and RX PowerSaving
+* Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
 
 | Board | Power Reduction (Avg) | Version|
 |------|---------|--------|
