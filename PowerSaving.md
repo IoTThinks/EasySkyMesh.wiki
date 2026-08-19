@@ -7,6 +7,13 @@
 ## 1. Repeaters and Room servers
 
 ## 2. BLE Companions
+Enabled by default:
+* PowerSaving 17.1: PowerSaving and RX PowerSaving
+
+| Board | Power Reduction | Effective version|
+|------|---------|--------|
+| Heltec v3 | 23mA (18-44mA) | PowerSaving 17.1 |
+| Heltec v4.2 | 35.6mA (32.7-58mA) | PowerSaving 17.1 |
 
 ## 3. USB Companions
 | Board | Power Reduction | Effective version|
