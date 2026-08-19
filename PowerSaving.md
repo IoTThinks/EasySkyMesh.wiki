@@ -10,12 +10,14 @@
 - RX PowerSaving: The LoRa RX for listening will enter sleep mode to save power. The LoRa chip will be waken up by LoRa preamble signals and process incomming packets without packet loss.
 
 ### 1.1 Repeaters and Room servers
-CLI: 
+PowerSaving CLIs: 
 * PowerSaving: **powersaving**, **powersaving on** and powersaving off. UART serial will be cut off in powersaving on.
-
+* GPS PowerSaving: set radio.rxps balanced and get radio.rxps. More commands are available [here](#21-rx-powersaving).
 
 Other features:
-*
+* Auto Reboot
+* Sensor
+* Auto path
 
 In plan:
 * [ESP32] Support button press during powersaving on to turn on screen and to off devices
@@ -43,5 +45,5 @@ In plan:
 | Xiao C3 and Wio sx1262 for Xiao (CDC) | 26.8mA => 14.2mA | PowerSaving 17.1 |
 
 ## 2. Detailed Information
-...
+### 2.1 RX PowerSaving
  
