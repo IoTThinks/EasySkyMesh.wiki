@@ -29,6 +29,7 @@ Enabled by default:
 
 | Board | Power Reduction (Avg) | Version|
 |------|---------|--------|
+| Heltec v4.2 (CDC) | 97.2mA => 34.5A | PowerSaving 17.1 |
 | Xiao Wio S3 (CDC) | 57.5mA => 19.9mA | PowerSaving 17.1 |
 | Xiao S3 and Wio sx1262 for Xiao (CDC) | 53.3mA => 19.1mA | PowerSaving 17.1 |
 | Xiao C3 and Wio sx1262 for Xiao (CDC) | 26.8mA => 14.2mA | PowerSaving 17.1 |
