@@ -18,7 +18,7 @@ We can keep MeshCore networks and devices to run continously when we need them m
 | RX PowerSaving | **set radio.rxps balanced** and ``get radio.rxps`` | ``off`` | [here](#23-rx-powersaving) |
 | Reboot interval | `get reboot.interval`, `set reboot.interval <hours>`.<br/>`hours`: 0-255. 0 is disabled | `0` (disabled) | To recover from LoRa deafness |
 | Sensor configuration | ``sensor`` | | To know the sensor GPIOs |
-| Return path for repeater| ``get outpath``, ``set outpath <hop1_hex,hop2_hex,...>``, `set outpath direct`, ``set outpath clear`` and ``set outpath flood`` | | [PR2586](https://github.com/meshcore-dev/MeshCore/pull/2586) |
+| Return path for repeater| ``get outpath``, ``set outpath <hop1_hex,hop2_hex,...>``, `set outpath direct`, ``set outpath clear`` and ``set outpath flood`` | Inactive | [PR2586](https://github.com/meshcore-dev/MeshCore/pull/2586) |
 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/4c8d2dd5-8568-4a94-b7ec-8f2742aa9021" />
 
