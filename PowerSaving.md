@@ -24,32 +24,9 @@ CLIs:
 Other features:
 * Time is kept accross reboot. This is to keep the adverts running.
 
-| Board | powersaving off<br/>set radio.rxps off | powersaving on<br/>set radio.rxps off | powersaving on <br/>set radio.rxps balanced | powersaving on <br/>set radio.rxps level 10 preamble 16 | Tested by |
-| --- | --- | --- | --- |  --- | --- |
-| Heltec T096 repeater | 15.3mA | 9.1 mA | 4.6-8.8mA | 2.8-8.4mA | IoTThinks |
-| Heltec T114 repeater | 14mA | 7.9mA | 3.4-7.5mA | 1.6-7.3mA | IoTThinks |
-| Heltec v4.2 repeater<br/>(FEM always on) | 50mA | 14.5mA | 9.9-13.9mA | 8.0-13.4mA | IoTThinks |
-| Heltec v4.3 repeater | - | - | - | - | IoTThinks |
-| RAK4631 repeater | 8.8mA | 6.0mA | 2.4-5.8mA | **0.9**-6.0mA | IoTThinks |
-| ProMicro NRF52840 + SX1262 | 14mA | 7.9mA | 4.7-6.2mA | 2.6-4.7mA | [user784213](https://github.com/user784213) |
-| T-Echo Lite BLE companion | - | 9.6-13.4mA | 4.7-13.4mA | - | IoTThinks |
-| T1000e BLE companion | - | 15-17mA via USB | 13-14mA via USB | - | IoTThinks |
-
-* RAK4631, T114, T096 and Heltec v4.2 repeaters
-<img height="256" alt="image" src="https://github.com/user-attachments/assets/526ae136-79dc-44cd-ad0a-ea4a7baca805" /> <img height="256" alt="image" src="https://github.com/user-attachments/assets/834f39a7-b420-479f-ad19-14b93ebcdff0" /> <img height="256" alt="image" src="https://github.com/user-attachments/assets/a5a8246e-23a6-4a14-b251-e8631411b88b" /> <img height="256" alt="image" src="https://github.com/user-attachments/assets/15d12004-85db-4333-8e44-15746e6f1757" />
-
 ### 1.2 BLE / BLE Companions
 * All PowerSaving features are enabled by **default**. RX PowerSaving is set as "balanced".
 * Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
-
-| Board | Power Reduction (Avg) | Test Version|
-|------|---------|--------|
-| Heltec v3 (BLE) | 112mA => 23mA | PowerSaving 17.1 |
-| Heltec v4.2 (BLE) | 120mA => 35.6mA | PowerSaving 17.1 |
-| Heltec v4.2 (USB) | 97.2mA => 34.5A | PowerSaving 17.1 |
-| Xiao Wio S3 (USB) | 57.5mA => 19.9mA | PowerSaving 17.1 |
-| Xiao S3 and Wio sx1262 for Xiao (USB) | 53.3mA => 19.1mA | PowerSaving 17.1 |
-| Xiao C3 and Wio sx1262 for Xiao (USB) | 26.8mA => 14.2mA | PowerSaving 17.1 |
 
 Other features
 * The uptime in m (minutes), h m (hours minutes) and d h (days hours) is shown on the left of the battery icon in the OLED.
@@ -157,3 +134,26 @@ err=<RadioLib error>,fail=<count>[,erx=<us>,eslp=<us>]
 - RXPS is currently supported by the SX1262 and LR1110 wrappers. Other radios remain in continuous RX and reject attempts to enable RXPS.
 - There is intentionally no RXPS watchdog, watchdog command, or periodic recovery. Recovery is limited to the immediate continuous-RX fallback after an arm error. After 3 consecutive arm failures the node stops retrying on every RX restart and stays in continuous RX until the RXPS configuration is set again or `clear stats` grants a fresh set of attempts.
 - On boards with a host-controlled RXEN pin, the RF switch is held in receive mode for the whole duty cycle (otherwise the node would be deaf). An external LNA on that pin therefore stays biased during the sleep windows, so the real power saving is smaller than the `rx`/`sleep` ratio implies.
+
+## 3. Test Results
+For repeaters
+| Board | powersaving off<br/>set radio.rxps off | powersaving on<br/>set radio.rxps off | powersaving on <br/>set radio.rxps balanced | powersaving on <br/>set radio.rxps level 10 preamble 16 | Tested by |
+| --- | --- | --- | --- |  --- | --- |
+| Heltec T096 repeater | 15.3mA | 9.1 mA | 4.6-8.8mA | 2.8-8.4mA | IoTThinks |
+| Heltec T114 repeater | 14mA | 7.9mA | 3.4-7.5mA | 1.6-7.3mA | IoTThinks |
+| Heltec v4.2 repeater<br/>(FEM always on) | 50mA | 14.5mA | 9.9-13.9mA | 8.0-13.4mA | IoTThinks |
+| Heltec v4.3 repeater | - | - | - | - | IoTThinks |
+| RAK4631 repeater | 8.8mA | 6.0mA | 2.4-5.8mA | **0.9**-6.0mA | IoTThinks |
+| ProMicro NRF52840 + SX1262 | 14mA | 7.9mA | 4.7-6.2mA | 2.6-4.7mA | [user784213](https://github.com/user784213) |
+| T-Echo Lite BLE companion | - | 9.6-13.4mA | 4.7-13.4mA | - | IoTThinks |
+| T1000e BLE companion | - | 15-17mA via USB | 13-14mA via USB | - | IoTThinks |
+
+For BLE / USB Companions
+| Board | Power Reduction (Avg) | Test Version|
+|------|---------|--------|
+| Heltec v3 (BLE) | 112mA => 23mA | PowerSaving 17.1 |
+| Heltec v4.2 (BLE) | 120mA => 35.6mA | PowerSaving 17.1 |
+| Heltec v4.2 (USB) | 97.2mA => 34.5A | PowerSaving 17.1 |
+| Xiao Wio S3 (USB) | 57.5mA => 19.9mA | PowerSaving 17.1 |
+| Xiao S3 and Wio sx1262 for Xiao (USB) | 53.3mA => 19.1mA | PowerSaving 17.1 |
+| Xiao C3 and Wio sx1262 for Xiao (USB) | 26.8mA => 14.2mA | PowerSaving 17.1 |
