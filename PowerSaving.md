@@ -11,8 +11,7 @@ We can keep MeshCore networks and devices to run continously when we need them m
 - **RX PowerSaving** (RXPS): The LoRa RX for listening will enter sleep mode to save power. The LoRa chip will be waken up by LoRa preamble signals and process incomming packets without packet loss. Reduced the last 6mA **down to 1mA**
 
 ### 1.1 Repeaters and Room servers
-CLIs:
-| Features | Quick Usage | Default | More Information |
+| Features | Quick Usage (CLIs) | Default | More Information |
 |------|---------|--------|--------|
 | PowerSaving | **powersaving on**, ``powersaving off`` and ``powersaving`` | ``off`` | [here](#21-powersaving) |
 | GPS PowerSaving | ``powersaving on`` first. Then **gps on**  and ``gps``| ``off`` | [here](#22-gps-powersaving) |
@@ -25,6 +24,7 @@ CLIs:
 
 Other features:
 * Time is kept accross reboot. This is to keep the adverts running.
+* Set dark theme for Heltec T096.
 
 ### 1.2 BLE / BLE Companions
 * All PowerSaving features are enabled by **default**. RX PowerSaving is set as "balanced".
