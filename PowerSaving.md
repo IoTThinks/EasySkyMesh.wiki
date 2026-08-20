@@ -67,9 +67,20 @@ Received packet triggers an interrupt to wake the MCU.
 * [RAK3401] GPS can not be power off in RAK3401 as the 3v3S power is shared between LoRa 1W modules and GPS modules.
 
 ### 2.3 RX PowerSaving
-RX PowerSaving uses RX duty cycle to reduce power during LoRa listening from 6mA down to mA:
-- RX duty cycle in LoRa SX1262/LR1110 means the radio periodically wakes into RX for a short window, listens for a LoRa preamble, then sleeps instead of continuously listening.
-- If the radio detects a preamble during the RX window, it can recognize that a LoRa packet is arriving and stay awake to receive the rest of the packet. The received packet can then generate a DIO1 interrupt to wake the MCU.
+RX PowerSaving periodically wakes the SX1262/LR1110 to listen for a short RX window, reducing power from ~6 mA to the mA range. When a preamble is detected, the radio stays awake to receive the full packet without packet loss, provided the preamble overlaps the RX window.
+
+**How it works?**
+- LoRa radio periodically wakes into RX, listens briefly, then sleeps.
+- This repeats continuously instead of keeping RX active all the time.
+
+**How it saves power?**
+- RX is active only for short listening windows.
+- The radio sleeps between windows, reducing RX power from around 6 mA to the mA range.
+
+**How it receives without packet loss?**
+- The radio wakes for an RX window and looks for the LoRa preamble.
+- If the preamble is detected, it stays awake to receive the full packet.
+- To avoid packet loss, the preamble must be long enough to overlap an RX window.
 
 **Usage:**
 - `get radio.rxps`
