@@ -139,7 +139,7 @@ err=<RadioLib error>,fail=<count>[,erx=<us>,eslp=<us>]
 
 ## 3. Test Results
 | Board | powersaving off<br/>set radio.rxps off | powersaving on<br/>set radio.rxps off | powersaving on <br/>set radio.rxps balanced | powersaving on <br/>set radio.rxps level 10 preamble 16 |
-| --- | --- | --- | --- |  --- | --- |
+| --- | --- | --- | --- |  --- |
 | Heltec T096 repeater | 15.3mA | 9.1 mA | 4.6-8.8mA | 2.8-8.4mA |
 | Heltec T114 repeater | 14mA | 7.9mA | 3.4-7.5mA | 1.6-7.3mA |
 | Heltec v4.2 repeater<br/>(FEM always on) | 50mA | 14.5mA | 9.9-13.9mA | 8.0-13.4mA |
@@ -154,13 +154,3 @@ err=<RadioLib error>,fail=<count>[,erx=<us>,eslp=<us>]
 | Xiao Wio S3 (USB) | 57.5mA | - | 19.9mA | - |
 | Xiao S3 and Wio sx1262 (USB) | 53.3mA | - | 19.1mA | - |
 | Xiao C3 and Wio sx1262 (USB) | 26.8mA | - | 14.2mA | - |
-
-For BLE / USB Companions
-| Board | Power Reduction (Avg) | Test Version|
-|------|---------|--------|
-| Heltec v3 (BLE) | 112mA => 23mA | PowerSaving 17.1 |
-| Heltec v4.2 (BLE) | 120mA => 35.6mA | PowerSaving 17.1 |
-| Heltec v4.2 (USB) | 97.2mA => 34.5A | PowerSaving 17.1 |
-| Xiao Wio S3 (USB) | 57.5mA => 19.9mA | PowerSaving 17.1 |
-| Xiao S3 and Wio sx1262 for Xiao (USB) | 53.3mA => 19.1mA | PowerSaving 17.1 |
-| Xiao C3 and Wio sx1262 for Xiao (USB) | 26.8mA => 14.2mA | PowerSaving 17.1 |
