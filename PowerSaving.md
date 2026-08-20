@@ -46,21 +46,20 @@ Other features
 ### 2.1 PowerSaving
 The MCU (ESP32 / nRF52) enters light sleep to reduce its power consumption, while the LoRa transceiver (SX1262 / LR1110) remains in continuous RX/listening mode. This allows the system to save significant MCU power without sacrificing LoRa packet reception. 
 
-**How it works?**
+**How it works**
 - MCU (ESP32 / nRF52) enters light sleep when idle.
-- LoRa chip (SX1262 / LR1110) stays in RX listening mode.
-- On packet reception, the LoRa chip triggers an interrupt to wake the MCU.
-- MCU reads and processes the packet, then sleeps again.
+- SX1262 / LR1110 stays in RX mode.
+Received packet triggers an interrupt to wake the MCU.
 
-**How it saves power?**
-- MCU CPU sleeps when there is no activity.
-- Only the low-power LoRa receiver remains active.
-- MCU wakes only when a packet is received.
+**How it saves power**
+- MCU sleeps when idle, reducing CPU power.
+- LoRa remains active to monitor the channel.
+- MCU wakes only when needed.
 
-**How it receives packets without loss?**
-- LoRa continuously listens even while the MCU sleeps.
-- It receives and buffers the packet in its FIFO.
-- The MCU wakes after reception, so there is no RX gap caused by MCU sleep.
+**How it receives without packet loss**
+- LoRa continuously listens while MCU sleeps.
+- Packet is received and buffered by the LoRa chip.
+- MCU wakes after reception, so no RX gap is created.
 
 **Notes:**
 * [ESP32] UART Serial will be cut off in repeater / room server after powersaving on.
@@ -74,7 +73,6 @@ RX PowerSaving uses RX duty cycle to reduce power during LoRa listening from 6mA
 - RX duty cycle in LoRa SX1262/LR1110 means the radio periodically wakes into RX for a short window, listens for a LoRa preamble, then sleeps instead of continuously listening.
 - If the radio detects a preamble during the RX window, it can recognize that a LoRa packet is arriving and stay awake to receive the rest of the packet. The received packet can then generate a DIO1 interrupt to wake the MCU.
 
-#### View or change RX power saving
 **Usage:**
 - `get radio.rxps`
 - `set radio.rxps off`
