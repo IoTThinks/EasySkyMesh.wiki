@@ -24,6 +24,20 @@ CLIs:
 Other features:
 * Time is kept accross reboot. This is to keep the adverts running.
 
+| Board | powersaving off<br/>set radio.rxps off | powersaving on<br/>set radio.rxps off | powersaving on <br/>set radio.rxps balanced | powersaving on <br/>set radio.rxps level 10 preamble 16 | Tested by |
+| --- | --- | --- | --- |  --- | --- |
+| Heltec T096 repeater | 15.3mA | 9.1 mA | 4.6-8.8mA | 2.8-8.4mA | IoTThinks |
+| Heltec T114 repeater | 14mA | 7.9mA | 3.4-7.5mA | 1.6-7.3mA | IoTThinks |
+| Heltec v4.2 repeater<br/>(FEM always on) | 50mA | 14.5mA | 9.9-13.9mA | 8.0-13.4mA | IoTThinks |
+| Heltec v4.3 repeater | - | - | - | - | IoTThinks |
+| RAK4631 repeater | 8.8mA | 6.0mA | 2.4-5.8mA | **0.9**-6.0mA | IoTThinks |
+| ProMicro NRF52840 + SX1262 | 14mA | 7.9mA | 4.7-6.2mA | 2.6-4.7mA | [user784213](https://github.com/user784213) |
+| T-Echo Lite BLE companion | - | 9.6-13.4mA | 4.7-13.4mA | - | IoTThinks |
+| T1000e BLE companion | - | 15-17mA via USB | 13-14mA via USB | - | IoTThinks |
+
+* RAK4631, T114, T096 and Heltec v4.2 repeaters
+<img height="256" alt="image" src="https://github.com/user-attachments/assets/526ae136-79dc-44cd-ad0a-ea4a7baca805" /> <img height="256" alt="image" src="https://github.com/user-attachments/assets/834f39a7-b420-479f-ad19-14b93ebcdff0" /> <img height="256" alt="image" src="https://github.com/user-attachments/assets/a5a8246e-23a6-4a14-b251-e8631411b88b" /> <img height="256" alt="image" src="https://github.com/user-attachments/assets/15d12004-85db-4333-8e44-15746e6f1757" />
+
 ### 1.2 BLE / BLE Companions
 * All PowerSaving features are enabled by **default**. RX PowerSaving is set as "balanced".
 * Boards with USB CDC will have higher power consumption than those with dedicated serial chip (CP2102...)
