@@ -77,6 +77,7 @@ GPS PowerSaving will on and off periodically to keep time syncronization for rep
 
 ### 2.3 RX PowerSaving
 RX PowerSaving periodically wakes the SX1262/LR1110 to listen for a short RX window, reducing power from ~6 mA to the mA range. When a preamble is detected, the radio stays awake to receive the full packet without packet loss, provided the preamble overlaps the RX window.
+- Side effect: Repeaters with RXPS enabled are less affected by noises from cell towers. It may due to LoRa RX only wakes up periodically.
 
 **How it works?**
 - LoRa radio periodically wakes into RX, listens briefly, then sleeps.
