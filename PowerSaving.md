@@ -45,6 +45,8 @@ Other features
 ## 2. Detailed Information
 ### 2.1 PowerSaving
 The MCU (ESP32 / nRF52) enters light sleep to reduce its power consumption, while the LoRa transceiver (SX1262 / LR1110) remains in continuous RX/listening mode. This allows the system to save significant MCU power without sacrificing LoRa packet reception. 
+- [ESP32] UART Serial will be cut off in repeater / room server after powersaving on.
+- [ESP32] Button pressing has not been supported in repeater / room server after powersaving on yet.
 
 **How it works**
 - MCU (ESP32 / nRF52) enters light sleep when idle.
@@ -60,10 +62,6 @@ Received packet triggers an interrupt to wake the MCU.
 - LoRa continuously listens while MCU sleeps.
 - Packet is received and buffered by the LoRa chip.
 - MCU wakes after reception, so no RX gap is created.
-
-**Notes:**
-* [ESP32] UART Serial will be cut off in repeater / room server after powersaving on.
-* [ESP32] Button pressing has not been supported in repeater / room server after powersaving on yet.
 
 ### 2.2 GPS PowerSaving
 * [RAK3401] GPS can not be power off in RAK3401 as the 3v3S power is shared between LoRa 1W modules and GPS modules.
