@@ -21,6 +21,8 @@ CLIs:
 | Sensor configuration | ``sensor`` | | To know the sensor GPIOs |
 | Return path for repeater| ``get outpath``, ``set outpath <hop1_hex,hop2_hex,...>``, `set outpath direct`, ``set outpath clear`` and ``set outpath flood`` | | [PR2586](https://github.com/meshcore-dev/MeshCore/pull/2586) |
 
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/4c8d2dd5-8568-4a94-b7ec-8f2742aa9021" />
+
 Other features:
 * Time is kept accross reboot. This is to keep the adverts running.
 
@@ -136,17 +138,22 @@ err=<RadioLib error>,fail=<count>[,erx=<us>,eslp=<us>]
 - On boards with a host-controlled RXEN pin, the RF switch is held in receive mode for the whole duty cycle (otherwise the node would be deaf). An external LNA on that pin therefore stays biased during the sleep windows, so the real power saving is smaller than the `rx`/`sleep` ratio implies.
 
 ## 3. Test Results
-For repeaters
-| Board | powersaving off<br/>set radio.rxps off | powersaving on<br/>set radio.rxps off | powersaving on <br/>set radio.rxps balanced | powersaving on <br/>set radio.rxps level 10 preamble 16 | Tested by |
+| Board | powersaving off<br/>set radio.rxps off | powersaving on<br/>set radio.rxps off | powersaving on <br/>set radio.rxps balanced | powersaving on <br/>set radio.rxps level 10 preamble 16 |
 | --- | --- | --- | --- |  --- | --- |
-| Heltec T096 repeater | 15.3mA | 9.1 mA | 4.6-8.8mA | 2.8-8.4mA | IoTThinks |
-| Heltec T114 repeater | 14mA | 7.9mA | 3.4-7.5mA | 1.6-7.3mA | IoTThinks |
-| Heltec v4.2 repeater<br/>(FEM always on) | 50mA | 14.5mA | 9.9-13.9mA | 8.0-13.4mA | IoTThinks |
-| Heltec v4.3 repeater | - | - | - | - | IoTThinks |
-| RAK4631 repeater | 8.8mA | 6.0mA | 2.4-5.8mA | **0.9**-6.0mA | IoTThinks |
-| ProMicro NRF52840 + SX1262 | 14mA | 7.9mA | 4.7-6.2mA | 2.6-4.7mA | [user784213](https://github.com/user784213) |
-| T-Echo Lite BLE companion | - | 9.6-13.4mA | 4.7-13.4mA | - | IoTThinks |
-| T1000e BLE companion | - | 15-17mA via USB | 13-14mA via USB | - | IoTThinks |
+| Heltec T096 repeater | 15.3mA | 9.1 mA | 4.6-8.8mA | 2.8-8.4mA |
+| Heltec T114 repeater | 14mA | 7.9mA | 3.4-7.5mA | 1.6-7.3mA |
+| Heltec v4.2 repeater<br/>(FEM always on) | 50mA | 14.5mA | 9.9-13.9mA | 8.0-13.4mA |
+| Heltec v4.3 repeater | - | - | - | - |
+| RAK4631 repeater | 8.8mA | 6.0mA | 2.4-5.8mA | **0.9**-6.0mA |
+| ProMicro NRF52840 + SX1262 | 14mA | 7.9mA | 4.7-6.2mA | 2.6-4.7mA |
+| T-Echo Lite (BLE) | - | 9.6-13.4mA | 4.7-13.4mA | - |
+| T1000e (BLE) | - | 15-17mA via USB | 13-14mA via USB | - |
+| Heltec v3 (BLE) | 112mA | - | 23mA | - |
+| Heltec v4.2 (BLE) | 120mA | - | 35.6mA | - |
+| Heltec v4.2 (USB) | 97.2mA | - | 34.5A | - |
+| Xiao Wio S3 (USB) | 57.5mA | - | 19.9mA | - |
+| Xiao S3 and Wio sx1262 (USB) | 53.3mA | - | 19.1mA | - |
+| Xiao C3 and Wio sx1262 (USB) | 26.8mA | - | 14.2mA | - |
 
 For BLE / USB Companions
 | Board | Power Reduction (Avg) | Test Version|
