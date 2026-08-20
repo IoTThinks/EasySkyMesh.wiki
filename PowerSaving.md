@@ -80,7 +80,7 @@ GPS PowerSaving will on and off periodically to keep time syncronization for rep
 - GPS PowerSaving is enabled by default when you enable GPS in MeshCore app.
 - Default GPS PowerSaving profile: Maximum 10 minutes to keep GPS on and sleep immediately when GPS is set. Sleep period is 5 minutes.
 
-<img height="512" alt="image" src="https://github.com/user-attachments/assets/fe9a17ed-b7ee-4386-a3c0-5be7b55fed5b" /> <img height="512" alt="image" src="https://github.com/user-attachments/assets/c77a3428-ac1f-4ff7-996e-19df7588860b" /> <img height="512" alt="image" src="https://github.com/user-attachments/assets/590ded76-b782-4ad0-968d-f3bda04402b6" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/fe9a17ed-b7ee-4386-a3c0-5be7b55fed5b" /> <img height="384" alt="image" src="https://github.com/user-attachments/assets/c77a3428-ac1f-4ff7-996e-19df7588860b" /> <img height="384" alt="image" src="https://github.com/user-attachments/assets/590ded76-b782-4ad0-968d-f3bda04402b6" />
 
 ### 2.3 RX PowerSaving
 RX PowerSaving periodically wakes the SX1262/LR1110 to listen for a short RX window, reducing power from ~6 mA to the mA range. When a preamble is detected, the radio stays awake to receive the full packet without packet loss, provided the preamble overlaps the RX window.
