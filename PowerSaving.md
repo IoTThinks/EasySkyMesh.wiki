@@ -64,7 +64,16 @@ Received packet triggers an interrupt to wake the MCU.
 - MCU wakes after reception, so no RX gap is created.
 
 ### 2.2 GPS PowerSaving
+GPS PowerSaving will on and off periodically to keep time syncronization for repeater / room server and location for BLE / USB companions:
 * [RAK3401] GPS can not be power off in RAK3401 as the 3v3S power is shared between LoRa 1W modules and GPS modules.
+
+**GPS PowerSaving for repeaters**:
+This is for repeaters to sync time with GPS without extra 20mA due to GPS.
+- GPS stays off most of the time and only wakes for time synchronization.
+- Enable with powersaving on then gps on; check status with gps.
+- GPS turns off immediately after a valid sync, or after 10 minutes, then waits 1 day before the next sync.
+- GPS syncs once at boot; force sync with gps sync (gps on required).
+- Valid time requires >5 satellites and year <2030.
 
 ### 2.3 RX PowerSaving
 RX PowerSaving periodically wakes the SX1262/LR1110 to listen for a short RX window, reducing power from ~6 mA to the mA range. When a preamble is detected, the radio stays awake to receive the full packet without packet loss, provided the preamble overlaps the RX window.
