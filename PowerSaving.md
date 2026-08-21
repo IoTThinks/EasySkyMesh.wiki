@@ -149,7 +149,7 @@ err=<RadioLib error>,fail=<count>[,erx=<us>,eslp=<us>]
 | ProMicro NRF52840 + SX1262 | 14mA | 7.9mA | 4.7-6.2mA | 2.6-4.7mA |
 | T-Echo Lite (BLE) | - | 9.6-13.4mA | 4.7-13.4mA | - |
 | T1000e (BLE) | 1 day | 2 days | 3 days | - |
-| Heltec v3 (BLE) | 112mA | - | 23mA | - |
+| Heltec v3 (BLE) | 112mA | - | 23mA (3.5 days on 3000mAh) | - |
 | Heltec v4.2 (BLE) | 120mA | - | 35.6mA | - |
 | Heltec v4.2 (USB) | 97.2mA | - | 34.5A | - |
 | Xiao Wio S3 (USB) | 57.5mA | - | 19.9mA | - |
