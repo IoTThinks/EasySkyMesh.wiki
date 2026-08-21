@@ -148,7 +148,7 @@ err=<RadioLib error>,fail=<count>[,erx=<us>,eslp=<us>]
 | RAK4631 repeater | 8.8mA | 6.0mA | 2.4-5.8mA | **0.9**-6.0mA |
 | ProMicro NRF52840 + SX1262 | 14mA | 7.9mA | 4.7-6.2mA | 2.6-4.7mA |
 | T-Echo Lite (BLE) | - | 9.6-13.4mA | 4.7-13.4mA | - |
-| T1000e (BLE) | - | 15-17mA via USB | 13-14mA via USB | - |
+| T1000e (BLE) | - | 1 day | 3 days | - |
 | Heltec v3 (BLE) | 112mA | - | 23mA | - |
 | Heltec v4.2 (BLE) | 120mA | - | 35.6mA | - |
 | Heltec v4.2 (USB) | 97.2mA | - | 34.5A | - |
