@@ -147,7 +147,7 @@ err=<RadioLib error>,fail=<count>[,erx=<us>,eslp=<us>]
 | Heltec v4.3 repeater | - | - | - | - |
 | RAK4631 repeater | 8.8mA | 6.0mA | 2.4-5.8mA | **0.9**-6.0mA |
 | ProMicro NRF52840 + SX1262 | 14mA | 7.9mA | 4.7-6.2mA | 2.6-4.7mA |
-| L1 Pro (BLE) | - | - | **16 days and 6 hours** at 38%, 3.46v | - |
+| L1 Pro (BLE) | - | - | **18 days** with GPS off | - |
 | T-Echo Lite (BLE) | - | 9.6-13.4mA | 4.7-13.4mA | - |
 | T1000e (BLE) | 1 day | 2 days | 3 days | - |
 | Heltec v3 (BLE) | 112mA | - | 23mA<br/>(4 days on 3000mAh) | - |
