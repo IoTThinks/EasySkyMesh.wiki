@@ -139,6 +139,11 @@ err=<RadioLib error>,fail=<count>[,erx=<us>,eslp=<us>]
 - On boards with a host-controlled RXEN pin, the RF switch is held in receive mode for the whole duty cycle (otherwise the node would be deaf). An external LNA on that pin therefore stays biased during the sleep windows, so the real power saving is smaller than the `rx`/`sleep` ratio implies.
 
 ## 3. Test Results
+Testing procedure:
+* Measure the power consumption at the battery cable to have most accurate result.
+* For Heltec v4.3, 4.3R8, T096 and Tracker v2, you may set **FEM off** to save 10mA: `set radio.fem.rxgain off`
+* For Heltec v4.3, 4.3R8, T096 and Tracker v2, you may use **femoff** version to save 10mA.
+
 | Board | powersaving off<br/>set radio.rxps off | powersaving on<br/>set radio.rxps off | powersaving on <br/>set radio.rxps balanced | powersaving on <br/>set radio.rxps level 10 preamble 16 |
 | --- | --- | --- | --- |  --- |
 | Heltec T096 repeater | 15.3mA | 9.1 mA | 4.6-8.8mA | 2.8-8.4mA |
