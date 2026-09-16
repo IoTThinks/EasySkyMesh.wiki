@@ -143,6 +143,7 @@ Testing procedure:
 * Measure the power consumption at the battery cable to have most accurate result.
 * For Heltec v4.3, 4.3R8, T096 and Tracker v2, you may set **FEM off** to save 10mA: `set radio.fem.rxgain off`
 * For Heltec v4.3, 4.3R8, T096 and Tracker v2, you may use **femoff** version to save 10mA.
+* GPS is off in MeshCore app for companions and by CLI `gps off` for repeaters
 
 | Board | powersaving off<br/>set radio.rxps off | powersaving on<br/>set radio.rxps off | powersaving on <br/>set radio.rxps balanced | powersaving on <br/>set radio.rxps level 10 preamble 16 |
 | --- | --- | --- | --- |  --- |
