@@ -155,7 +155,7 @@ Testing procedure:
 | ProMicro NRF52840 + SX1262 | 14mA | 7.9mA | 4.7-6.2mA | 2.6-4.7mA |
 | L1 Pro (BLE) | - | - | **18 days** with GPS off | - |
 | T-Echo Lite (BLE) | - | 9.6-13.4mA | 4.7-13.4mA | - |
-| T1000e (BLE) | 1 day | 2 days | 3 days | - |
+| T1000e (BLE) | 1 day (11.45mA) | 2 days (8.59mA) | 3 days (6.98mA) | - |
 | Heltec v3 (BLE) | 112mA | - | 23mA<br/>(4 days on 3000mAh) | - |
 | Heltec v4.2 (BLE) | 120mA | - | 35.6mA | - |
 | Heltec v4.2 (USB) | 97.2mA | - | 34.5A | - |
