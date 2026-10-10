@@ -160,7 +160,7 @@ Testing procedure:
 | Heltec v4.2 (BLE) | 120mA | - | 35.6mA | - |
 | Heltec v4.2 (USB) | 97.2mA | - | 34.5A | - |
 | Heltec v4.3R8 (BLE) | 1xxmA | - | 36.7mA | - |
-| RAK WisMeshTag (BLE) | 9.38mA | - | **4.89mA**, GPS on 28.60mA | - |
+| RAK WisMeshTag (BLE) | 9.38mA | 6.76mA | **4.89mA**<br/>28.60mA (GPS on) | - |
 | Seeed X1 (BLE) | - | - | **2.9mA** at USB | - |
 | Xiao Wio S3 (USB) | 57.5mA | - | 19.9mA | - |
 | Xiao S3 and Wio sx1262 (USB) | 53.3mA | - | 19.1mA | - |
