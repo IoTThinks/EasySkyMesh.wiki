@@ -159,6 +159,7 @@ Testing procedure:
 | Heltec v3 (BLE) | 112mA | - | 23mA<br/>(4 days on 3000mAh) | - |
 | Heltec v4.2 (BLE) | 120mA | - | 35.6mA | - |
 | Heltec v4.2 (USB) | 97.2mA | - | 34.5A | - |
+| Heltec v4.3R8 (BLE) | 1xxmA | - | 36.7mA | - |
 | Xiao Wio S3 (USB) | 57.5mA | - | 19.9mA | - |
 | Xiao S3 and Wio sx1262 (USB) | 53.3mA | - | 19.1mA | - |
 | Xiao C3 and Wio sx1262 (USB) | 26.8mA | - | 14.2mA | - |
