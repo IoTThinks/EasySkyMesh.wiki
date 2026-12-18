@@ -1,4 +1,4 @@
-# How it works
+# Up to 5× longer battery life for ESP32 and nRF52 MeshCore boards.
 We can keep MeshCore networks and devices to run continously when we need them most:
 - Repeaters / room servers can last 1+ week on 3000mAh battery. It has survived **long winters** in EU / US and even in Iceland and Denmark
 - Companions can last 3 days (for ESP32) or even 1 week (for NRF52) for **long off-grid trips**
@@ -35,7 +35,7 @@ Other features
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/c47cd334-7399-4fe3-ba9e-8efedd5154e7" />
 
 
-## 2. Detailed Information
+## 2. How it works
 ### 2.1 PowerSaving
 The MCU (ESP32 / nRF52) enters light sleep to reduce its power consumption, while the LoRa transceiver (SX1262 / LR1110) remains in continuous RX/listening mode. This allows the system to save significant MCU power without sacrificing LoRa packet reception. 
 - [ESP32] UART Serial will be cut off in repeater / room server after powersaving on.
