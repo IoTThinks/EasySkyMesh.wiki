@@ -1,4 +1,4 @@
-# Up to 5× longer battery life for ESP32 and nRF52 MeshCore boards.
+# Up to 5× longer battery life
 We can keep MeshCore networks and devices to run continously when we need them most:
 - Repeaters / room servers can last 1+ week on 3000mAh battery. It has survived **long winters** in EU / US and even in Iceland and Denmark
 - Companions can last 3 days (for ESP32) or even 1 week (for NRF52) for **long off-grid trips**
